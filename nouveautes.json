@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-30",
+ "maj": "2026-12-01",
  "recettes": [
   {
    "site": "marmiton",
@@ -9,7 +9,7 @@
    "total": 35,
    "pour": 4,
    "publie": "2026-06-30",
-   "vu": "2026-11-30"
+   "vu": "2026-12-01"
   },
   {
    "site": "marmiton",
@@ -19,7 +19,7 @@
    "total": 15,
    "pour": 4,
    "publie": "2026-06-30",
-   "vu": "2026-11-30"
+   "vu": "2026-12-01"
   },
   {
    "site": "marmiton",
@@ -29,7 +29,7 @@
    "total": 15,
    "pour": 6,
    "publie": "2006-10-23",
-   "vu": "2026-11-30"
+   "vu": "2026-12-01"
   },
   {
    "site": "marmiton",
@@ -39,7 +39,7 @@
    "total": 270,
    "pour": 4,
    "publie": "2026-05-26",
-   "vu": "2026-11-30"
+   "vu": "2026-12-01"
   },
   {
    "site": "marmiton",
@@ -49,7 +49,7 @@
    "total": 40,
    "pour": 4,
    "publie": "2026-05-27",
-   "vu": "2026-11-30"
+   "vu": "2026-12-01"
   },
   {
    "site": "marmiton",
@@ -59,7 +59,7 @@
    "total": 15,
    "pour": 4,
    "publie": "2026-05-27",
-   "vu": "2026-11-30"
+   "vu": "2026-12-01"
   },
   {
    "site": "marmiton",
@@ -69,7 +69,7 @@
    "total": 205,
    "pour": 4,
    "publie": "2026-05-19",
-   "vu": "2026-11-30"
+   "vu": "2026-12-01"
   },
   {
    "site": "marmiton",
@@ -79,7 +79,7 @@
    "total": 75,
    "pour": 4,
    "publie": "2026-01-16",
-   "vu": "2026-11-30"
+   "vu": "2026-12-01"
   },
   {
    "site": "marmiton",
@@ -89,7 +89,7 @@
    "total": 210,
    "pour": 0,
    "publie": "2025-12-02",
-   "vu": "2026-11-30"
+   "vu": "2026-12-01"
   },
   {
    "site": "marmiton",
@@ -99,7 +99,7 @@
    "total": 65,
    "pour": 4,
    "publie": "2025-12-02",
-   "vu": "2026-11-30"
+   "vu": "2026-12-01"
   },
   {
    "site": "marmiton",
@@ -109,7 +109,7 @@
    "total": 50,
    "pour": 4,
    "publie": "2025-12-02",
-   "vu": "2026-11-30"
+   "vu": "2026-12-01"
   },
   {
    "site": "marmiton",
@@ -119,7 +119,7 @@
    "total": 65,
    "pour": 4,
    "publie": "2025-12-02",
-   "vu": "2026-11-30"
+   "vu": "2026-12-01"
   },
   {
    "site": "marmiton",
@@ -129,7 +129,7 @@
    "total": 15,
    "pour": 4,
    "publie": "2025-12-02",
-   "vu": "2026-11-30"
+   "vu": "2026-12-01"
   },
   {
    "site": "marmiton",
@@ -139,7 +139,7 @@
    "total": 125,
    "pour": 4,
    "publie": "2025-12-02",
-   "vu": "2026-11-30"
+   "vu": "2026-12-01"
   },
   {
    "site": "marmiton",
@@ -149,7 +149,57 @@
    "total": 45,
    "pour": 4,
    "publie": "2025-12-02",
-   "vu": "2026-11-30"
+   "vu": "2026-12-01"
+  },
+  {
+   "site": "cuisineaz",
+   "titre": "Quiche lorraine maison au comté",
+   "url": "https://www.cuisineaz.com/recettes/quiche-lorraine-maison-au-comte-la-recette-gourmande-de-tous-les-jours-126715.aspx",
+   "prep": 25,
+   "total": 77,
+   "pour": 6,
+   "publie": "2026-12-01",
+   "vu": "2026-12-01"
+  },
+  {
+   "site": "cuisineaz",
+   "titre": "Magret de canard aux kakis et au miel de châtaignier",
+   "url": "https://www.cuisineaz.com/recettes/magret-de-canard-aux-kakis-et-au-miel-de-chataignier-la-recette-sucree-salee-d-automne-126731.aspx",
+   "prep": 25,
+   "total": 50,
+   "pour": 4,
+   "publie": "2026-11-30",
+   "vu": "2026-12-01"
+  },
+  {
+   "site": "cuisineaz",
+   "titre": "Saucisse-purée maison",
+   "url": "https://www.cuisineaz.com/recettes/saucisse-puree-maison-la-recette-facile-et-reconfortante-126733.aspx",
+   "prep": 15,
+   "total": 60,
+   "pour": 4,
+   "publie": "2026-11-30",
+   "vu": "2026-12-01"
+  },
+  {
+   "site": "cuisineaz",
+   "titre": "Gratin de pâtes aux lardons, champignons et reblochon facile",
+   "url": "https://www.cuisineaz.com/recettes/gratin-de-pates-aux-lardons-champignons-et-reblochon-facile-126455.aspx",
+   "prep": 10,
+   "total": 40,
+   "pour": 4,
+   "publie": "2026-11-30",
+   "vu": "2026-12-01"
+  },
+  {
+   "site": "cuisineaz",
+   "titre": "Acini di pepe au brocoli et parmesan",
+   "url": "https://www.cuisineaz.com/recettes/acini-di-pepe-au-brocoli-et-parmesan-la-recette-rapide-et-economique-126719.aspx",
+   "prep": 15,
+   "total": 30,
+   "pour": 4,
+   "publie": "2026-11-30",
+   "vu": "2026-12-01"
   },
   {
    "site": "cuisineaz",
@@ -159,7 +209,7 @@
    "total": 50,
    "pour": 6,
    "publie": "2026-11-29",
-   "vu": "2026-11-30"
+   "vu": "2026-12-01"
   },
   {
    "site": "cuisineaz",
@@ -169,7 +219,7 @@
    "total": 30,
    "pour": 4,
    "publie": "2026-11-29",
-   "vu": "2026-11-30"
+   "vu": "2026-12-01"
   },
   {
    "site": "cuisineaz",
@@ -179,7 +229,7 @@
    "total": 25,
    "pour": 1,
    "publie": "2022-06-24",
-   "vu": "2026-11-30"
+   "vu": "2026-12-01"
   },
   {
    "site": "cuisineaz",
@@ -189,7 +239,7 @@
    "total": 270,
    "pour": 8,
    "publie": "2026-11-28",
-   "vu": "2026-11-30"
+   "vu": "2026-12-01"
   },
   {
    "site": "cuisineaz",
@@ -199,7 +249,7 @@
    "total": 50,
    "pour": 6,
    "publie": "2026-11-28",
-   "vu": "2026-11-30"
+   "vu": "2026-12-01"
   },
   {
    "site": "cuisineaz",
@@ -209,7 +259,7 @@
    "total": 60,
    "pour": 4,
    "publie": "2026-11-28",
-   "vu": "2026-11-30"
+   "vu": "2026-12-01"
   },
   {
    "site": "cuisineaz",
@@ -219,7 +269,7 @@
    "total": 25,
    "pour": 6,
    "publie": "2022-06-09",
-   "vu": "2026-11-30"
+   "vu": "2026-12-01"
   },
   {
    "site": "cuisineaz",
@@ -229,7 +279,7 @@
    "total": 60,
    "pour": 4,
    "publie": "2026-11-27",
-   "vu": "2026-11-30"
+   "vu": "2026-12-01"
   },
   {
    "site": "cuisineaz",
@@ -239,7 +289,7 @@
    "total": 30,
    "pour": 4,
    "publie": "2026-11-27",
-   "vu": "2026-11-30"
+   "vu": "2026-12-01"
   },
   {
    "site": "cuisineaz",
@@ -249,7 +299,7 @@
    "total": 30,
    "pour": 4,
    "publie": "2026-11-27",
-   "vu": "2026-11-30"
+   "vu": "2026-12-01"
   },
   {
    "site": "cuisineaz",
@@ -259,7 +309,7 @@
    "total": 60,
    "pour": 4,
    "publie": "2023-11-27",
-   "vu": "2026-11-30"
+   "vu": "2026-12-01"
   },
   {
    "site": "cuisineaz",
@@ -269,7 +319,7 @@
    "total": 110,
    "pour": 6,
    "publie": "2026-11-26",
-   "vu": "2026-11-30"
+   "vu": "2026-12-01"
   },
   {
    "site": "cuisineaz",
@@ -279,7 +329,7 @@
    "total": 10,
    "pour": 4,
    "publie": "2026-11-26",
-   "vu": "2026-11-30"
+   "vu": "2026-12-01"
   },
   {
    "site": "cuisineaz",
@@ -289,7 +339,7 @@
    "total": 50,
    "pour": 2,
    "publie": "2023-04-13",
-   "vu": "2026-11-30"
+   "vu": "2026-12-01"
   },
   {
    "site": "cuisineaz",
@@ -299,7 +349,7 @@
    "total": 75,
    "pour": 4,
    "publie": "2026-11-25",
-   "vu": "2026-11-30"
+   "vu": "2026-12-01"
   },
   {
    "site": "cuisineaz",
@@ -309,7 +359,7 @@
    "total": 30,
    "pour": 4,
    "publie": "2026-11-25",
-   "vu": "2026-11-30"
+   "vu": "2026-12-01"
   },
   {
    "site": "cuisineaz",
@@ -319,7 +369,7 @@
    "total": 30,
    "pour": 4,
    "publie": "2026-11-25",
-   "vu": "2026-11-30"
+   "vu": "2026-12-01"
   },
   {
    "site": "cuisineaz",
@@ -329,7 +379,7 @@
    "total": 50,
    "pour": 4,
    "publie": "2026-11-25",
-   "vu": "2026-11-30"
+   "vu": "2026-12-01"
   },
   {
    "site": "cuisineaz",
@@ -339,7 +389,7 @@
    "total": 105,
    "pour": 4,
    "publie": "2026-11-24",
-   "vu": "2026-11-30"
+   "vu": "2026-12-01"
   },
   {
    "site": "cuisineaz",
@@ -349,7 +399,7 @@
    "total": 110,
    "pour": 4,
    "publie": "2026-11-24",
-   "vu": "2026-11-30"
+   "vu": "2026-12-01"
   },
   {
    "site": "cuisineaz",
@@ -950,56 +1000,6 @@
    "pour": 4,
    "publie": "2022-11-29",
    "vu": "2026-11-18"
-  },
-  {
-   "site": "cuisineaz",
-   "titre": "Velouté de petits pois aux lardons",
-   "url": "https://www.cuisineaz.com/recettes/veloute-de-petits-pois-aux-lardons-632.aspx",
-   "prep": 15,
-   "total": 55,
-   "pour": 4,
-   "publie": "2022-06-23",
-   "vu": "2026-11-18"
-  },
-  {
-   "site": "cuisineaz",
-   "titre": "Tourte aux cuisses de grenouilles",
-   "url": "https://www.cuisineaz.com/recettes/tourte-aux-cuisses-de-grenouilles-18146.aspx",
-   "prep": 30,
-   "total": 85,
-   "pour": 4,
-   "publie": "2022-05-28",
-   "vu": "2026-11-18"
-  },
-  {
-   "site": "cuisineaz",
-   "titre": "One pot pasta poulet brocoli chèvre",
-   "url": "https://www.cuisineaz.com/recettes/one-pot-pasta-poulet-brocoli-chevre-la-recette-rapide-du-soir-126237.aspx",
-   "prep": 10,
-   "total": 30,
-   "pour": 4,
-   "publie": "2026-11-09",
-   "vu": "2026-11-18"
-  },
-  {
-   "site": "cuisineaz",
-   "titre": "Cuisses de dinde braisées à l'orange et aux épices",
-   "url": "https://www.cuisineaz.com/recettes/cuisses-de-dinde-braisees-a-l-orange-et-aux-epices-la-recette-au-four-126249.aspx",
-   "prep": 30,
-   "total": 210,
-   "pour": 6,
-   "publie": "2026-11-09",
-   "vu": "2026-11-17"
-  },
-  {
-   "site": "cuisineaz",
-   "titre": "Tarte à l'oignon au comté",
-   "url": "https://www.cuisineaz.com/recettes/tarte-a-l-oignon-au-comte-la-recette-facile-et-gratinee-126236.aspx",
-   "prep": 20,
-   "total": 60,
-   "pour": 6,
-   "publie": "2026-11-09",
-   "vu": "2026-11-17"
   }
  ]
 }
