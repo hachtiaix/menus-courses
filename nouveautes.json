@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-01",
+ "maj": "2026-12-02",
  "recettes": [
   {
    "site": "marmiton",
@@ -9,7 +9,7 @@
    "total": 35,
    "pour": 4,
    "publie": "2026-06-30",
-   "vu": "2026-12-01"
+   "vu": "2026-12-02"
   },
   {
    "site": "marmiton",
@@ -19,7 +19,7 @@
    "total": 15,
    "pour": 4,
    "publie": "2026-06-30",
-   "vu": "2026-12-01"
+   "vu": "2026-12-02"
   },
   {
    "site": "marmiton",
@@ -29,7 +29,7 @@
    "total": 15,
    "pour": 6,
    "publie": "2006-10-23",
-   "vu": "2026-12-01"
+   "vu": "2026-12-02"
   },
   {
    "site": "marmiton",
@@ -39,7 +39,7 @@
    "total": 270,
    "pour": 4,
    "publie": "2026-05-26",
-   "vu": "2026-12-01"
+   "vu": "2026-12-02"
   },
   {
    "site": "marmiton",
@@ -49,7 +49,7 @@
    "total": 40,
    "pour": 4,
    "publie": "2026-05-27",
-   "vu": "2026-12-01"
+   "vu": "2026-12-02"
   },
   {
    "site": "marmiton",
@@ -59,7 +59,7 @@
    "total": 15,
    "pour": 4,
    "publie": "2026-05-27",
-   "vu": "2026-12-01"
+   "vu": "2026-12-02"
   },
   {
    "site": "marmiton",
@@ -69,7 +69,7 @@
    "total": 205,
    "pour": 4,
    "publie": "2026-05-19",
-   "vu": "2026-12-01"
+   "vu": "2026-12-02"
   },
   {
    "site": "marmiton",
@@ -79,7 +79,7 @@
    "total": 75,
    "pour": 4,
    "publie": "2026-01-16",
-   "vu": "2026-12-01"
+   "vu": "2026-12-02"
   },
   {
    "site": "marmiton",
@@ -89,7 +89,7 @@
    "total": 210,
    "pour": 0,
    "publie": "2025-12-02",
-   "vu": "2026-12-01"
+   "vu": "2026-12-02"
   },
   {
    "site": "marmiton",
@@ -99,7 +99,7 @@
    "total": 65,
    "pour": 4,
    "publie": "2025-12-02",
-   "vu": "2026-12-01"
+   "vu": "2026-12-02"
   },
   {
    "site": "marmiton",
@@ -109,7 +109,7 @@
    "total": 50,
    "pour": 4,
    "publie": "2025-12-02",
-   "vu": "2026-12-01"
+   "vu": "2026-12-02"
   },
   {
    "site": "marmiton",
@@ -119,7 +119,7 @@
    "total": 65,
    "pour": 4,
    "publie": "2025-12-02",
-   "vu": "2026-12-01"
+   "vu": "2026-12-02"
   },
   {
    "site": "marmiton",
@@ -129,7 +129,7 @@
    "total": 15,
    "pour": 4,
    "publie": "2025-12-02",
-   "vu": "2026-12-01"
+   "vu": "2026-12-02"
   },
   {
    "site": "marmiton",
@@ -139,7 +139,7 @@
    "total": 125,
    "pour": 4,
    "publie": "2025-12-02",
-   "vu": "2026-12-01"
+   "vu": "2026-12-02"
   },
   {
    "site": "marmiton",
@@ -149,7 +149,27 @@
    "total": 45,
    "pour": 4,
    "publie": "2025-12-02",
-   "vu": "2026-12-01"
+   "vu": "2026-12-02"
+  },
+  {
+   "site": "cuisineaz",
+   "titre": "Velouté familial de légumes aux haricots blancs",
+   "url": "https://www.cuisineaz.com/recettes/veloute-familial-de-legumes-aux-haricots-blancs-simple-onctueux-et-economique-126717.aspx",
+   "prep": 20,
+   "total": 45,
+   "pour": 4,
+   "publie": "2026-12-02",
+   "vu": "2026-12-02"
+  },
+  {
+   "site": "cuisineaz",
+   "titre": "Noix de Saint-Jacques poêlées aux carottes fanes et au beurre citronné",
+   "url": "https://www.cuisineaz.com/recettes/noix-de-saint-jacques-poelees-aux-carottes-fanes-et-au-beurre-citronne-126730.aspx",
+   "prep": 20,
+   "total": 45,
+   "pour": 4,
+   "publie": "2026-12-01",
+   "vu": "2026-12-02"
   },
   {
    "site": "cuisineaz",
@@ -159,7 +179,27 @@
    "total": 77,
    "pour": 6,
    "publie": "2026-12-01",
-   "vu": "2026-12-01"
+   "vu": "2026-12-02"
+  },
+  {
+   "site": "cuisineaz",
+   "titre": "Tartare de bar au Tzatziki",
+   "url": "https://www.cuisineaz.com/recettes/tartare-de-bar-au-tzatziki-115820.aspx",
+   "prep": 15,
+   "total": 45,
+   "pour": 4,
+   "publie": "2022-11-30",
+   "vu": "2026-12-02"
+  },
+  {
+   "site": "cuisineaz",
+   "titre": "Salade de betterave",
+   "url": "https://www.cuisineaz.com/recettes/salade-de-betterave-27530.aspx",
+   "prep": 20,
+   "total": 20,
+   "pour": 4,
+   "publie": "2022-05-31",
+   "vu": "2026-12-02"
   },
   {
    "site": "cuisineaz",
@@ -169,7 +209,7 @@
    "total": 50,
    "pour": 4,
    "publie": "2026-11-30",
-   "vu": "2026-12-01"
+   "vu": "2026-12-02"
   },
   {
    "site": "cuisineaz",
@@ -179,7 +219,7 @@
    "total": 60,
    "pour": 4,
    "publie": "2026-11-30",
-   "vu": "2026-12-01"
+   "vu": "2026-12-02"
   },
   {
    "site": "cuisineaz",
@@ -189,7 +229,7 @@
    "total": 40,
    "pour": 4,
    "publie": "2026-11-30",
-   "vu": "2026-12-01"
+   "vu": "2026-12-02"
   },
   {
    "site": "cuisineaz",
@@ -199,7 +239,7 @@
    "total": 30,
    "pour": 4,
    "publie": "2026-11-30",
-   "vu": "2026-12-01"
+   "vu": "2026-12-02"
   },
   {
    "site": "cuisineaz",
@@ -209,7 +249,7 @@
    "total": 50,
    "pour": 6,
    "publie": "2026-11-29",
-   "vu": "2026-12-01"
+   "vu": "2026-12-02"
   },
   {
    "site": "cuisineaz",
@@ -219,7 +259,7 @@
    "total": 30,
    "pour": 4,
    "publie": "2026-11-29",
-   "vu": "2026-12-01"
+   "vu": "2026-12-02"
   },
   {
    "site": "cuisineaz",
@@ -229,7 +269,7 @@
    "total": 25,
    "pour": 1,
    "publie": "2022-06-24",
-   "vu": "2026-12-01"
+   "vu": "2026-12-02"
   },
   {
    "site": "cuisineaz",
@@ -239,7 +279,7 @@
    "total": 270,
    "pour": 8,
    "publie": "2026-11-28",
-   "vu": "2026-12-01"
+   "vu": "2026-12-02"
   },
   {
    "site": "cuisineaz",
@@ -249,7 +289,7 @@
    "total": 50,
    "pour": 6,
    "publie": "2026-11-28",
-   "vu": "2026-12-01"
+   "vu": "2026-12-02"
   },
   {
    "site": "cuisineaz",
@@ -259,7 +299,7 @@
    "total": 60,
    "pour": 4,
    "publie": "2026-11-28",
-   "vu": "2026-12-01"
+   "vu": "2026-12-02"
   },
   {
    "site": "cuisineaz",
@@ -269,7 +309,7 @@
    "total": 25,
    "pour": 6,
    "publie": "2022-06-09",
-   "vu": "2026-12-01"
+   "vu": "2026-12-02"
   },
   {
    "site": "cuisineaz",
@@ -279,7 +319,7 @@
    "total": 60,
    "pour": 4,
    "publie": "2026-11-27",
-   "vu": "2026-12-01"
+   "vu": "2026-12-02"
   },
   {
    "site": "cuisineaz",
@@ -289,7 +329,7 @@
    "total": 30,
    "pour": 4,
    "publie": "2026-11-27",
-   "vu": "2026-12-01"
+   "vu": "2026-12-02"
   },
   {
    "site": "cuisineaz",
@@ -299,7 +339,7 @@
    "total": 30,
    "pour": 4,
    "publie": "2026-11-27",
-   "vu": "2026-12-01"
+   "vu": "2026-12-02"
   },
   {
    "site": "cuisineaz",
@@ -309,7 +349,7 @@
    "total": 60,
    "pour": 4,
    "publie": "2023-11-27",
-   "vu": "2026-12-01"
+   "vu": "2026-12-02"
   },
   {
    "site": "cuisineaz",
@@ -319,7 +359,7 @@
    "total": 110,
    "pour": 6,
    "publie": "2026-11-26",
-   "vu": "2026-12-01"
+   "vu": "2026-12-02"
   },
   {
    "site": "cuisineaz",
@@ -329,7 +369,7 @@
    "total": 10,
    "pour": 4,
    "publie": "2026-11-26",
-   "vu": "2026-12-01"
+   "vu": "2026-12-02"
   },
   {
    "site": "cuisineaz",
@@ -339,7 +379,7 @@
    "total": 50,
    "pour": 2,
    "publie": "2023-04-13",
-   "vu": "2026-12-01"
+   "vu": "2026-12-02"
   },
   {
    "site": "cuisineaz",
@@ -349,7 +389,7 @@
    "total": 75,
    "pour": 4,
    "publie": "2026-11-25",
-   "vu": "2026-12-01"
+   "vu": "2026-12-02"
   },
   {
    "site": "cuisineaz",
@@ -359,7 +399,7 @@
    "total": 30,
    "pour": 4,
    "publie": "2026-11-25",
-   "vu": "2026-12-01"
+   "vu": "2026-12-02"
   },
   {
    "site": "cuisineaz",
@@ -960,46 +1000,6 @@
    "pour": 4,
    "publie": "2022-08-31",
    "vu": "2026-11-19"
-  },
-  {
-   "site": "cuisineaz",
-   "titre": "Œufs de caille au saumon fumé avec mayonnaise citronnée",
-   "url": "https://www.cuisineaz.com/recettes/oeufs-de-caille-au-saumon-fume-avec-mayonnaise-citronnee-58138.aspx",
-   "prep": 5,
-   "total": 20,
-   "pour": 5,
-   "publie": "2022-06-17",
-   "vu": "2026-11-19"
-  },
-  {
-   "site": "cuisineaz",
-   "titre": "Hareng frais aux oignons",
-   "url": "https://www.cuisineaz.com/recettes/hareng-frais-aux-oignons-126212.aspx",
-   "prep": 20,
-   "total": 50,
-   "pour": 3,
-   "publie": "2026-11-10",
-   "vu": "2026-11-18"
-  },
-  {
-   "site": "cuisineaz",
-   "titre": "Mont d'or au micro-ondes",
-   "url": "https://www.cuisineaz.com/recettes/mont-d-or-au-micro-ondes-la-recette-express-avec-pommes-de-terre-et-jambon-cru-126241.aspx",
-   "prep": 3,
-   "total": 6,
-   "pour": 4,
-   "publie": "2026-11-10",
-   "vu": "2026-11-18"
-  },
-  {
-   "site": "cuisineaz",
-   "titre": "Mini buches de Noël au tarama",
-   "url": "https://www.cuisineaz.com/recettes/mini-buches-de-noel-au-tarama-115803.aspx",
-   "prep": 15,
-   "total": 15,
-   "pour": 4,
-   "publie": "2022-11-29",
-   "vu": "2026-11-18"
   }
  ]
 }
