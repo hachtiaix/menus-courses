@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-02",
+ "maj": "2026-12-03",
  "recettes": [
   {
    "site": "marmiton",
@@ -9,7 +9,7 @@
    "total": 35,
    "pour": 4,
    "publie": "2026-06-30",
-   "vu": "2026-12-02"
+   "vu": "2026-12-03"
   },
   {
    "site": "marmiton",
@@ -19,7 +19,7 @@
    "total": 15,
    "pour": 4,
    "publie": "2026-06-30",
-   "vu": "2026-12-02"
+   "vu": "2026-12-03"
   },
   {
    "site": "marmiton",
@@ -29,7 +29,7 @@
    "total": 15,
    "pour": 6,
    "publie": "2006-10-23",
-   "vu": "2026-12-02"
+   "vu": "2026-12-03"
   },
   {
    "site": "marmiton",
@@ -39,7 +39,7 @@
    "total": 270,
    "pour": 4,
    "publie": "2026-05-26",
-   "vu": "2026-12-02"
+   "vu": "2026-12-03"
   },
   {
    "site": "marmiton",
@@ -49,7 +49,7 @@
    "total": 40,
    "pour": 4,
    "publie": "2026-05-27",
-   "vu": "2026-12-02"
+   "vu": "2026-12-03"
   },
   {
    "site": "marmiton",
@@ -59,7 +59,7 @@
    "total": 15,
    "pour": 4,
    "publie": "2026-05-27",
-   "vu": "2026-12-02"
+   "vu": "2026-12-03"
   },
   {
    "site": "marmiton",
@@ -69,7 +69,7 @@
    "total": 205,
    "pour": 4,
    "publie": "2026-05-19",
-   "vu": "2026-12-02"
+   "vu": "2026-12-03"
   },
   {
    "site": "marmiton",
@@ -79,7 +79,7 @@
    "total": 75,
    "pour": 4,
    "publie": "2026-01-16",
-   "vu": "2026-12-02"
+   "vu": "2026-12-03"
   },
   {
    "site": "marmiton",
@@ -89,7 +89,7 @@
    "total": 210,
    "pour": 0,
    "publie": "2025-12-02",
-   "vu": "2026-12-02"
+   "vu": "2026-12-03"
   },
   {
    "site": "marmiton",
@@ -99,7 +99,7 @@
    "total": 65,
    "pour": 4,
    "publie": "2025-12-02",
-   "vu": "2026-12-02"
+   "vu": "2026-12-03"
   },
   {
    "site": "marmiton",
@@ -109,7 +109,7 @@
    "total": 50,
    "pour": 4,
    "publie": "2025-12-02",
-   "vu": "2026-12-02"
+   "vu": "2026-12-03"
   },
   {
    "site": "marmiton",
@@ -119,7 +119,7 @@
    "total": 65,
    "pour": 4,
    "publie": "2025-12-02",
-   "vu": "2026-12-02"
+   "vu": "2026-12-03"
   },
   {
    "site": "marmiton",
@@ -129,7 +129,7 @@
    "total": 15,
    "pour": 4,
    "publie": "2025-12-02",
-   "vu": "2026-12-02"
+   "vu": "2026-12-03"
   },
   {
    "site": "marmiton",
@@ -139,7 +139,7 @@
    "total": 125,
    "pour": 4,
    "publie": "2025-12-02",
-   "vu": "2026-12-02"
+   "vu": "2026-12-03"
   },
   {
    "site": "marmiton",
@@ -149,7 +149,57 @@
    "total": 45,
    "pour": 4,
    "publie": "2025-12-02",
-   "vu": "2026-12-02"
+   "vu": "2026-12-03"
+  },
+  {
+   "site": "cuisineaz",
+   "titre": "Baeckeoffe alsacien traditionnel",
+   "url": "https://www.cuisineaz.com/recettes/baeckeoffe-alsacien-traditionnel-boeuf-porc-et-agneau-mijotes-au-vin-blanc-126090.aspx",
+   "prep": 30,
+   "total": 210,
+   "pour": 8,
+   "publie": "2026-12-03",
+   "vu": "2026-12-03"
+  },
+  {
+   "site": "cuisineaz",
+   "titre": "Purée de pommes de terre au beurre",
+   "url": "https://www.cuisineaz.com/recettes/puree-de-pommes-de-terre-au-beurre-la-recette-genereuse-et-onctueuse-126729.aspx",
+   "prep": 15,
+   "total": 55,
+   "pour": 4,
+   "publie": "2026-12-03",
+   "vu": "2026-12-03"
+  },
+  {
+   "site": "cuisineaz",
+   "titre": "Saint-Jacques snackées & crémeux de carottes",
+   "url": "https://www.cuisineaz.com/recettes/saint-jacques-snackees-cremeux-de-carottes-126795.aspx",
+   "prep": 15,
+   "total": 35,
+   "pour": 4,
+   "publie": "2026-12-03",
+   "vu": "2026-12-03"
+  },
+  {
+   "site": "cuisineaz",
+   "titre": "Wok à la dinde de Noël et aux petits légumes",
+   "url": "https://www.cuisineaz.com/recettes/wok-a-la-dinde-de-noel-et-aux-petits-legumes-57051.aspx",
+   "prep": 30,
+   "total": 45,
+   "pour": 6,
+   "publie": "2022-06-24",
+   "vu": "2026-12-03"
+  },
+  {
+   "site": "cuisineaz",
+   "titre": "Sapin de Noël en pâte feuilletée à la pâte de spéculoos",
+   "url": "https://www.cuisineaz.com/recettes/sapin-de-noel-en-pate-feuilletee-a-la-pate-de-speculoos-126360.aspx",
+   "prep": 25,
+   "total": 55,
+   "pour": 8,
+   "publie": "2026-12-02",
+   "vu": "2026-12-03"
   },
   {
    "site": "cuisineaz",
@@ -159,7 +209,7 @@
    "total": 45,
    "pour": 4,
    "publie": "2026-12-02",
-   "vu": "2026-12-02"
+   "vu": "2026-12-03"
   },
   {
    "site": "cuisineaz",
@@ -169,7 +219,7 @@
    "total": 45,
    "pour": 4,
    "publie": "2026-12-01",
-   "vu": "2026-12-02"
+   "vu": "2026-12-03"
   },
   {
    "site": "cuisineaz",
@@ -179,7 +229,7 @@
    "total": 77,
    "pour": 6,
    "publie": "2026-12-01",
-   "vu": "2026-12-02"
+   "vu": "2026-12-03"
   },
   {
    "site": "cuisineaz",
@@ -189,7 +239,7 @@
    "total": 45,
    "pour": 4,
    "publie": "2022-11-30",
-   "vu": "2026-12-02"
+   "vu": "2026-12-03"
   },
   {
    "site": "cuisineaz",
@@ -199,7 +249,7 @@
    "total": 20,
    "pour": 4,
    "publie": "2022-05-31",
-   "vu": "2026-12-02"
+   "vu": "2026-12-03"
   },
   {
    "site": "cuisineaz",
@@ -209,7 +259,7 @@
    "total": 50,
    "pour": 4,
    "publie": "2026-11-30",
-   "vu": "2026-12-02"
+   "vu": "2026-12-03"
   },
   {
    "site": "cuisineaz",
@@ -219,7 +269,7 @@
    "total": 60,
    "pour": 4,
    "publie": "2026-11-30",
-   "vu": "2026-12-02"
+   "vu": "2026-12-03"
   },
   {
    "site": "cuisineaz",
@@ -229,7 +279,7 @@
    "total": 40,
    "pour": 4,
    "publie": "2026-11-30",
-   "vu": "2026-12-02"
+   "vu": "2026-12-03"
   },
   {
    "site": "cuisineaz",
@@ -239,7 +289,7 @@
    "total": 30,
    "pour": 4,
    "publie": "2026-11-30",
-   "vu": "2026-12-02"
+   "vu": "2026-12-03"
   },
   {
    "site": "cuisineaz",
@@ -249,7 +299,7 @@
    "total": 50,
    "pour": 6,
    "publie": "2026-11-29",
-   "vu": "2026-12-02"
+   "vu": "2026-12-03"
   },
   {
    "site": "cuisineaz",
@@ -259,7 +309,7 @@
    "total": 30,
    "pour": 4,
    "publie": "2026-11-29",
-   "vu": "2026-12-02"
+   "vu": "2026-12-03"
   },
   {
    "site": "cuisineaz",
@@ -269,7 +319,7 @@
    "total": 25,
    "pour": 1,
    "publie": "2022-06-24",
-   "vu": "2026-12-02"
+   "vu": "2026-12-03"
   },
   {
    "site": "cuisineaz",
@@ -279,7 +329,7 @@
    "total": 270,
    "pour": 8,
    "publie": "2026-11-28",
-   "vu": "2026-12-02"
+   "vu": "2026-12-03"
   },
   {
    "site": "cuisineaz",
@@ -289,7 +339,7 @@
    "total": 50,
    "pour": 6,
    "publie": "2026-11-28",
-   "vu": "2026-12-02"
+   "vu": "2026-12-03"
   },
   {
    "site": "cuisineaz",
@@ -299,7 +349,7 @@
    "total": 60,
    "pour": 4,
    "publie": "2026-11-28",
-   "vu": "2026-12-02"
+   "vu": "2026-12-03"
   },
   {
    "site": "cuisineaz",
@@ -309,7 +359,7 @@
    "total": 25,
    "pour": 6,
    "publie": "2022-06-09",
-   "vu": "2026-12-02"
+   "vu": "2026-12-03"
   },
   {
    "site": "cuisineaz",
@@ -319,7 +369,7 @@
    "total": 60,
    "pour": 4,
    "publie": "2026-11-27",
-   "vu": "2026-12-02"
+   "vu": "2026-12-03"
   },
   {
    "site": "cuisineaz",
@@ -329,7 +379,7 @@
    "total": 30,
    "pour": 4,
    "publie": "2026-11-27",
-   "vu": "2026-12-02"
+   "vu": "2026-12-03"
   },
   {
    "site": "cuisineaz",
@@ -339,7 +389,7 @@
    "total": 30,
    "pour": 4,
    "publie": "2026-11-27",
-   "vu": "2026-12-02"
+   "vu": "2026-12-03"
   },
   {
    "site": "cuisineaz",
@@ -349,7 +399,7 @@
    "total": 60,
    "pour": 4,
    "publie": "2023-11-27",
-   "vu": "2026-12-02"
+   "vu": "2026-12-03"
   },
   {
    "site": "cuisineaz",
@@ -949,56 +999,6 @@
    "total": 50,
    "pour": 6,
    "publie": "2026-11-12",
-   "vu": "2026-11-19"
-  },
-  {
-   "site": "cuisineaz",
-   "titre": "Croquettes de quinoa à la Tomme de Savoie IGP",
-   "url": "https://www.cuisineaz.com/recettes/croquettes-de-quinoa-a-la-tomme-de-savoie-igp-116130.aspx",
-   "prep": 10,
-   "total": 10,
-   "pour": 2,
-   "publie": "2023-04-11",
-   "vu": "2026-11-19"
-  },
-  {
-   "site": "cuisineaz",
-   "titre": "Oeufs mimosa aux sardines de ma grand-mère",
-   "url": "https://www.cuisineaz.com/recettes/oeufs-mimosa-aux-sardines-de-ma-grand-mere-69467.aspx",
-   "prep": 10,
-   "total": 19,
-   "pour": 4,
-   "publie": "2022-09-11",
-   "vu": "2026-11-19"
-  },
-  {
-   "site": "cuisineaz",
-   "titre": "Velouté de petit salé aux lentilles corail et épices tandoori",
-   "url": "https://www.cuisineaz.com/recettes/veloute-de-petit-sale-aux-lentilles-corail-et-epices-tandoori-59509.aspx",
-   "prep": 15,
-   "total": 35,
-   "pour": 4,
-   "publie": "2022-06-23",
-   "vu": "2026-11-19"
-  },
-  {
-   "site": "cuisineaz",
-   "titre": "Gratin de riz jambon et champignons",
-   "url": "https://www.cuisineaz.com/recettes/gratin-de-riz-jambon-et-champignons-126215.aspx",
-   "prep": 10,
-   "total": 30,
-   "pour": 4,
-   "publie": "2026-11-11",
-   "vu": "2026-11-19"
-  },
-  {
-   "site": "cuisineaz",
-   "titre": "Ile flottante poire-amande",
-   "url": "https://www.cuisineaz.com/recettes/ile-flottante-poire-amande-84819.aspx",
-   "prep": 15,
-   "total": 25,
-   "pour": 4,
-   "publie": "2022-08-31",
    "vu": "2026-11-19"
   }
  ]
