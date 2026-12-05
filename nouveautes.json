@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-03",
+ "maj": "2026-12-05",
  "recettes": [
   {
    "site": "marmiton",
@@ -9,7 +9,7 @@
    "total": 35,
    "pour": 4,
    "publie": "2026-06-30",
-   "vu": "2026-12-03"
+   "vu": "2026-12-05"
   },
   {
    "site": "marmiton",
@@ -19,7 +19,7 @@
    "total": 15,
    "pour": 4,
    "publie": "2026-06-30",
-   "vu": "2026-12-03"
+   "vu": "2026-12-05"
   },
   {
    "site": "marmiton",
@@ -29,7 +29,7 @@
    "total": 15,
    "pour": 6,
    "publie": "2006-10-23",
-   "vu": "2026-12-03"
+   "vu": "2026-12-05"
   },
   {
    "site": "marmiton",
@@ -39,7 +39,7 @@
    "total": 270,
    "pour": 4,
    "publie": "2026-05-26",
-   "vu": "2026-12-03"
+   "vu": "2026-12-05"
   },
   {
    "site": "marmiton",
@@ -49,7 +49,7 @@
    "total": 40,
    "pour": 4,
    "publie": "2026-05-27",
-   "vu": "2026-12-03"
+   "vu": "2026-12-05"
   },
   {
    "site": "marmiton",
@@ -59,7 +59,7 @@
    "total": 15,
    "pour": 4,
    "publie": "2026-05-27",
-   "vu": "2026-12-03"
+   "vu": "2026-12-05"
   },
   {
    "site": "marmiton",
@@ -69,7 +69,7 @@
    "total": 205,
    "pour": 4,
    "publie": "2026-05-19",
-   "vu": "2026-12-03"
+   "vu": "2026-12-05"
   },
   {
    "site": "marmiton",
@@ -79,7 +79,7 @@
    "total": 75,
    "pour": 4,
    "publie": "2026-01-16",
-   "vu": "2026-12-03"
+   "vu": "2026-12-05"
   },
   {
    "site": "marmiton",
@@ -89,7 +89,7 @@
    "total": 210,
    "pour": 0,
    "publie": "2025-12-02",
-   "vu": "2026-12-03"
+   "vu": "2026-12-05"
   },
   {
    "site": "marmiton",
@@ -99,7 +99,7 @@
    "total": 65,
    "pour": 4,
    "publie": "2025-12-02",
-   "vu": "2026-12-03"
+   "vu": "2026-12-05"
   },
   {
    "site": "marmiton",
@@ -109,7 +109,7 @@
    "total": 50,
    "pour": 4,
    "publie": "2025-12-02",
-   "vu": "2026-12-03"
+   "vu": "2026-12-05"
   },
   {
    "site": "marmiton",
@@ -119,7 +119,7 @@
    "total": 65,
    "pour": 4,
    "publie": "2025-12-02",
-   "vu": "2026-12-03"
+   "vu": "2026-12-05"
   },
   {
    "site": "marmiton",
@@ -129,7 +129,7 @@
    "total": 15,
    "pour": 4,
    "publie": "2025-12-02",
-   "vu": "2026-12-03"
+   "vu": "2026-12-05"
   },
   {
    "site": "marmiton",
@@ -139,7 +139,7 @@
    "total": 125,
    "pour": 4,
    "publie": "2025-12-02",
-   "vu": "2026-12-03"
+   "vu": "2026-12-05"
   },
   {
    "site": "marmiton",
@@ -149,7 +149,37 @@
    "total": 45,
    "pour": 4,
    "publie": "2025-12-02",
-   "vu": "2026-12-03"
+   "vu": "2026-12-05"
+  },
+  {
+   "site": "cuisineaz",
+   "titre": "Vol-au-vent de poulet, boulettes et fruits de mer",
+   "url": "https://www.cuisineaz.com/recettes/vol-au-vent-de-poulet-boulettes-et-fruits-de-mer-la-recette-belge-revisitee-126057.aspx",
+   "prep": 25,
+   "total": 60,
+   "pour": 4,
+   "publie": "2026-12-04",
+   "vu": "2026-12-05"
+  },
+  {
+   "site": "cuisineaz",
+   "titre": "Citronnade à la menthe fraîche",
+   "url": "https://www.cuisineaz.com/recettes/citronnade-a-la-menthe-fraiche-la-recette-maison-facile-126086.aspx",
+   "prep": 10,
+   "total": 10,
+   "pour": 4,
+   "publie": "2026-12-04",
+   "vu": "2026-12-05"
+  },
+  {
+   "site": "cuisineaz",
+   "titre": "Quiche lorraine au petit-suisse",
+   "url": "https://www.cuisineaz.com/recettes/quiche-lorraine-au-petit-suisse-la-recette-familiale-facile-et-cremeuse-126718.aspx",
+   "prep": 20,
+   "total": 60,
+   "pour": 6,
+   "publie": "2026-12-04",
+   "vu": "2026-12-05"
   },
   {
    "site": "cuisineaz",
@@ -159,7 +189,7 @@
    "total": 210,
    "pour": 8,
    "publie": "2026-12-03",
-   "vu": "2026-12-03"
+   "vu": "2026-12-05"
   },
   {
    "site": "cuisineaz",
@@ -169,7 +199,7 @@
    "total": 55,
    "pour": 4,
    "publie": "2026-12-03",
-   "vu": "2026-12-03"
+   "vu": "2026-12-05"
   },
   {
    "site": "cuisineaz",
@@ -179,7 +209,7 @@
    "total": 35,
    "pour": 4,
    "publie": "2026-12-03",
-   "vu": "2026-12-03"
+   "vu": "2026-12-05"
   },
   {
    "site": "cuisineaz",
@@ -189,7 +219,7 @@
    "total": 45,
    "pour": 6,
    "publie": "2022-06-24",
-   "vu": "2026-12-03"
+   "vu": "2026-12-05"
   },
   {
    "site": "cuisineaz",
@@ -199,7 +229,7 @@
    "total": 55,
    "pour": 8,
    "publie": "2026-12-02",
-   "vu": "2026-12-03"
+   "vu": "2026-12-05"
   },
   {
    "site": "cuisineaz",
@@ -209,7 +239,7 @@
    "total": 45,
    "pour": 4,
    "publie": "2026-12-02",
-   "vu": "2026-12-03"
+   "vu": "2026-12-05"
   },
   {
    "site": "cuisineaz",
@@ -219,7 +249,7 @@
    "total": 45,
    "pour": 4,
    "publie": "2026-12-01",
-   "vu": "2026-12-03"
+   "vu": "2026-12-05"
   },
   {
    "site": "cuisineaz",
@@ -229,7 +259,7 @@
    "total": 77,
    "pour": 6,
    "publie": "2026-12-01",
-   "vu": "2026-12-03"
+   "vu": "2026-12-05"
   },
   {
    "site": "cuisineaz",
@@ -239,17 +269,7 @@
    "total": 45,
    "pour": 4,
    "publie": "2022-11-30",
-   "vu": "2026-12-03"
-  },
-  {
-   "site": "cuisineaz",
-   "titre": "Salade de betterave",
-   "url": "https://www.cuisineaz.com/recettes/salade-de-betterave-27530.aspx",
-   "prep": 20,
-   "total": 20,
-   "pour": 4,
-   "publie": "2022-05-31",
-   "vu": "2026-12-03"
+   "vu": "2026-12-05"
   },
   {
    "site": "cuisineaz",
@@ -259,7 +279,7 @@
    "total": 50,
    "pour": 4,
    "publie": "2026-11-30",
-   "vu": "2026-12-03"
+   "vu": "2026-12-05"
   },
   {
    "site": "cuisineaz",
@@ -269,7 +289,7 @@
    "total": 60,
    "pour": 4,
    "publie": "2026-11-30",
-   "vu": "2026-12-03"
+   "vu": "2026-12-05"
   },
   {
    "site": "cuisineaz",
@@ -279,7 +299,7 @@
    "total": 40,
    "pour": 4,
    "publie": "2026-11-30",
-   "vu": "2026-12-03"
+   "vu": "2026-12-05"
   },
   {
    "site": "cuisineaz",
@@ -289,7 +309,7 @@
    "total": 30,
    "pour": 4,
    "publie": "2026-11-30",
-   "vu": "2026-12-03"
+   "vu": "2026-12-05"
   },
   {
    "site": "cuisineaz",
@@ -299,7 +319,7 @@
    "total": 50,
    "pour": 6,
    "publie": "2026-11-29",
-   "vu": "2026-12-03"
+   "vu": "2026-12-05"
   },
   {
    "site": "cuisineaz",
@@ -309,7 +329,7 @@
    "total": 30,
    "pour": 4,
    "publie": "2026-11-29",
-   "vu": "2026-12-03"
+   "vu": "2026-12-05"
   },
   {
    "site": "cuisineaz",
@@ -319,7 +339,7 @@
    "total": 25,
    "pour": 1,
    "publie": "2022-06-24",
-   "vu": "2026-12-03"
+   "vu": "2026-12-05"
   },
   {
    "site": "cuisineaz",
@@ -329,7 +349,7 @@
    "total": 270,
    "pour": 8,
    "publie": "2026-11-28",
-   "vu": "2026-12-03"
+   "vu": "2026-12-05"
   },
   {
    "site": "cuisineaz",
@@ -339,7 +359,7 @@
    "total": 50,
    "pour": 6,
    "publie": "2026-11-28",
-   "vu": "2026-12-03"
+   "vu": "2026-12-05"
   },
   {
    "site": "cuisineaz",
@@ -349,7 +369,7 @@
    "total": 60,
    "pour": 4,
    "publie": "2026-11-28",
-   "vu": "2026-12-03"
+   "vu": "2026-12-05"
   },
   {
    "site": "cuisineaz",
@@ -359,7 +379,7 @@
    "total": 25,
    "pour": 6,
    "publie": "2022-06-09",
-   "vu": "2026-12-03"
+   "vu": "2026-12-05"
   },
   {
    "site": "cuisineaz",
@@ -369,7 +389,7 @@
    "total": 60,
    "pour": 4,
    "publie": "2026-11-27",
-   "vu": "2026-12-03"
+   "vu": "2026-12-05"
   },
   {
    "site": "cuisineaz",
@@ -379,6 +399,16 @@
    "total": 30,
    "pour": 4,
    "publie": "2026-11-27",
+   "vu": "2026-12-05"
+  },
+  {
+   "site": "cuisineaz",
+   "titre": "Salade de betterave",
+   "url": "https://www.cuisineaz.com/recettes/salade-de-betterave-27530.aspx",
+   "prep": 20,
+   "total": 20,
+   "pour": 4,
+   "publie": "2022-05-31",
    "vu": "2026-12-03"
   },
   {
@@ -970,36 +1000,6 @@
    "pour": 4,
    "publie": "2026-11-14",
    "vu": "2026-11-20"
-  },
-  {
-   "site": "cuisineaz",
-   "titre": "Buns chorizo poireaux et fromage",
-   "url": "https://www.cuisineaz.com/recettes/buns-chorizo-poireaux-et-fromage-126403.aspx",
-   "prep": 20,
-   "total": 45,
-   "pour": 4,
-   "publie": "2026-11-13",
-   "vu": "2026-11-19"
-  },
-  {
-   "site": "cuisineaz",
-   "titre": "Soupe de chou-fleur",
-   "url": "https://www.cuisineaz.com/recettes/soupe-de-chou-fleur-126219.aspx",
-   "prep": 5,
-   "total": 25,
-   "pour": 4,
-   "publie": "2026-11-13",
-   "vu": "2026-11-19"
-  },
-  {
-   "site": "cuisineaz",
-   "titre": "Tourte poireaux, lardons et reblochon",
-   "url": "https://www.cuisineaz.com/recettes/tourte-poireaux-lardons-et-reblochon-la-recette-facile-et-gourmande-126242.aspx",
-   "prep": 20,
-   "total": 50,
-   "pour": 6,
-   "publie": "2026-11-12",
-   "vu": "2026-11-19"
   }
  ]
 }
