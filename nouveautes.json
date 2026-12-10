@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-09",
+ "maj": "2026-12-10",
  "recettes": [
   {
    "site": "marmiton",
@@ -9,7 +9,7 @@
    "total": 35,
    "pour": 4,
    "publie": "2026-06-30",
-   "vu": "2026-12-09"
+   "vu": "2026-12-10"
   },
   {
    "site": "marmiton",
@@ -19,7 +19,7 @@
    "total": 15,
    "pour": 4,
    "publie": "2026-06-30",
-   "vu": "2026-12-09"
+   "vu": "2026-12-10"
   },
   {
    "site": "marmiton",
@@ -29,7 +29,7 @@
    "total": 15,
    "pour": 6,
    "publie": "2006-10-23",
-   "vu": "2026-12-09"
+   "vu": "2026-12-10"
   },
   {
    "site": "marmiton",
@@ -39,7 +39,7 @@
    "total": 270,
    "pour": 4,
    "publie": "2026-05-26",
-   "vu": "2026-12-09"
+   "vu": "2026-12-10"
   },
   {
    "site": "marmiton",
@@ -49,7 +49,7 @@
    "total": 40,
    "pour": 4,
    "publie": "2026-05-27",
-   "vu": "2026-12-09"
+   "vu": "2026-12-10"
   },
   {
    "site": "marmiton",
@@ -59,7 +59,7 @@
    "total": 15,
    "pour": 4,
    "publie": "2026-05-27",
-   "vu": "2026-12-09"
+   "vu": "2026-12-10"
   },
   {
    "site": "marmiton",
@@ -69,7 +69,7 @@
    "total": 205,
    "pour": 4,
    "publie": "2026-05-19",
-   "vu": "2026-12-09"
+   "vu": "2026-12-10"
   },
   {
    "site": "marmiton",
@@ -79,7 +79,7 @@
    "total": 75,
    "pour": 4,
    "publie": "2026-01-16",
-   "vu": "2026-12-09"
+   "vu": "2026-12-10"
   },
   {
    "site": "marmiton",
@@ -89,7 +89,7 @@
    "total": 210,
    "pour": 0,
    "publie": "2025-12-02",
-   "vu": "2026-12-09"
+   "vu": "2026-12-10"
   },
   {
    "site": "marmiton",
@@ -99,7 +99,7 @@
    "total": 65,
    "pour": 4,
    "publie": "2025-12-02",
-   "vu": "2026-12-09"
+   "vu": "2026-12-10"
   },
   {
    "site": "marmiton",
@@ -109,7 +109,7 @@
    "total": 50,
    "pour": 4,
    "publie": "2025-12-02",
-   "vu": "2026-12-09"
+   "vu": "2026-12-10"
   },
   {
    "site": "marmiton",
@@ -119,7 +119,7 @@
    "total": 65,
    "pour": 4,
    "publie": "2025-12-02",
-   "vu": "2026-12-09"
+   "vu": "2026-12-10"
   },
   {
    "site": "marmiton",
@@ -129,7 +129,7 @@
    "total": 15,
    "pour": 4,
    "publie": "2025-12-02",
-   "vu": "2026-12-09"
+   "vu": "2026-12-10"
   },
   {
    "site": "marmiton",
@@ -139,7 +139,7 @@
    "total": 125,
    "pour": 4,
    "publie": "2025-12-02",
-   "vu": "2026-12-09"
+   "vu": "2026-12-10"
   },
   {
    "site": "marmiton",
@@ -149,7 +149,67 @@
    "total": 45,
    "pour": 4,
    "publie": "2025-12-02",
-   "vu": "2026-12-09"
+   "vu": "2026-12-10"
+  },
+  {
+   "site": "cuisineaz",
+   "titre": "Œufs au plat au beurre persillé et à l’ail",
+   "url": "https://www.cuisineaz.com/recettes/oeufs-au-plat-au-beurre-persille-et-a-l-ail-la-recette-express-a-la-poele-127004.aspx",
+   "prep": 10,
+   "total": 15,
+   "pour": 2,
+   "publie": "2026-12-10",
+   "vu": "2026-12-10"
+  },
+  {
+   "site": "cuisineaz",
+   "titre": "Soupe de lentilles et œuf poché",
+   "url": "https://www.cuisineaz.com/recettes/soupe-de-lentilles-et-oeuf-poche-la-recette-elegante-pour-noel-127010.aspx",
+   "prep": 20,
+   "total": 65,
+   "pour": 4,
+   "publie": "2026-12-09",
+   "vu": "2026-12-10"
+  },
+  {
+   "site": "cuisineaz",
+   "titre": "Polenta crémeuse à la coco et butternut épicée",
+   "url": "https://www.cuisineaz.com/recettes/polenta-cremeuse-a-la-coco-et-butternut-epicee-le-plat-vegetarien-aux-pois-chiches-127005.aspx",
+   "prep": 10,
+   "total": 40,
+   "pour": 4,
+   "publie": "2026-12-09",
+   "vu": "2026-12-10"
+  },
+  {
+   "site": "cuisineaz",
+   "titre": "Carpaccio saumon-ananas et sa crème d'avocat Del Monte®",
+   "url": "https://www.cuisineaz.com/recettes/carpaccio-saumon-ananas-et-sa-creme-d-avocat-116889.aspx",
+   "prep": 15,
+   "total": 15,
+   "pour": 4,
+   "publie": "2023-12-01",
+   "vu": "2026-12-10"
+  },
+  {
+   "site": "cuisineaz",
+   "titre": "Salade de choux crus et cuits pour le Réveillon",
+   "url": "https://www.cuisineaz.com/recettes/salade-de-choux-crus-et-cuits-pour-le-reveillon-127011.aspx",
+   "prep": 20,
+   "total": 27,
+   "pour": 4,
+   "publie": "2026-12-08",
+   "vu": "2026-12-10"
+  },
+  {
+   "site": "cuisineaz",
+   "titre": "Gravlax de saumon express au citron vert et à l’aneth",
+   "url": "https://www.cuisineaz.com/recettes/gravlax-de-saumon-express-au-citron-vert-et-a-l-aneth-l-entree-sans-cuisson-prete-en-1-heure-127013.aspx",
+   "prep": 20,
+   "total": 20,
+   "pour": 4,
+   "publie": "2026-12-08",
+   "vu": "2026-12-10"
   },
   {
    "site": "cuisineaz",
@@ -159,7 +219,7 @@
    "total": 65,
    "pour": 4,
    "publie": "2026-12-07",
-   "vu": "2026-12-08"
+   "vu": "2026-12-10"
   },
   {
    "site": "cuisineaz",
@@ -169,7 +229,7 @@
    "total": 50,
    "pour": 4,
    "publie": "2026-12-07",
-   "vu": "2026-12-08"
+   "vu": "2026-12-10"
   },
   {
    "site": "cuisineaz",
@@ -179,7 +239,7 @@
    "total": 85,
    "pour": 4,
    "publie": "2026-12-07",
-   "vu": "2026-12-08"
+   "vu": "2026-12-10"
   },
   {
    "site": "cuisineaz",
@@ -189,7 +249,7 @@
    "total": 25,
    "pour": 4,
    "publie": "2026-12-07",
-   "vu": "2026-12-08"
+   "vu": "2026-12-10"
   },
   {
    "site": "cuisineaz",
@@ -199,7 +259,7 @@
    "total": 40,
    "pour": 6,
    "publie": "2022-11-16",
-   "vu": "2026-12-08"
+   "vu": "2026-12-10"
   },
   {
    "site": "cuisineaz",
@@ -209,7 +269,7 @@
    "total": 35,
    "pour": 4,
    "publie": "2026-12-06",
-   "vu": "2026-12-08"
+   "vu": "2026-12-10"
   },
   {
    "site": "cuisineaz",
@@ -219,7 +279,7 @@
    "total": 29,
    "pour": 2,
    "publie": "2026-12-06",
-   "vu": "2026-12-08"
+   "vu": "2026-12-10"
   },
   {
    "site": "cuisineaz",
@@ -229,7 +289,7 @@
    "total": 50,
    "pour": 4,
    "publie": "2026-12-06",
-   "vu": "2026-12-08"
+   "vu": "2026-12-10"
   },
   {
    "site": "cuisineaz",
@@ -239,7 +299,7 @@
    "total": 45,
    "pour": 4,
    "publie": "2026-12-06",
-   "vu": "2026-12-08"
+   "vu": "2026-12-10"
   },
   {
    "site": "cuisineaz",
@@ -249,7 +309,7 @@
    "total": 30,
    "pour": 2,
    "publie": "2026-12-05",
-   "vu": "2026-12-08"
+   "vu": "2026-12-10"
   },
   {
    "site": "cuisineaz",
@@ -259,7 +319,7 @@
    "total": 37,
    "pour": 4,
    "publie": "2026-12-05",
-   "vu": "2026-12-08"
+   "vu": "2026-12-10"
   },
   {
    "site": "cuisineaz",
@@ -269,7 +329,7 @@
    "total": 20,
    "pour": 6,
    "publie": "2023-12-01",
-   "vu": "2026-12-08"
+   "vu": "2026-12-10"
   },
   {
    "site": "cuisineaz",
@@ -279,7 +339,7 @@
    "total": 60,
    "pour": 4,
    "publie": "2026-12-04",
-   "vu": "2026-12-08"
+   "vu": "2026-12-10"
   },
   {
    "site": "cuisineaz",
@@ -289,7 +349,7 @@
    "total": 10,
    "pour": 4,
    "publie": "2026-12-04",
-   "vu": "2026-12-08"
+   "vu": "2026-12-10"
   },
   {
    "site": "cuisineaz",
@@ -299,7 +359,7 @@
    "total": 60,
    "pour": 6,
    "publie": "2026-12-04",
-   "vu": "2026-12-08"
+   "vu": "2026-12-10"
   },
   {
    "site": "cuisineaz",
@@ -309,7 +369,7 @@
    "total": 210,
    "pour": 8,
    "publie": "2026-12-03",
-   "vu": "2026-12-08"
+   "vu": "2026-12-10"
   },
   {
    "site": "cuisineaz",
@@ -319,7 +379,7 @@
    "total": 55,
    "pour": 4,
    "publie": "2026-12-03",
-   "vu": "2026-12-08"
+   "vu": "2026-12-10"
   },
   {
    "site": "cuisineaz",
@@ -329,7 +389,7 @@
    "total": 35,
    "pour": 4,
    "publie": "2026-12-03",
-   "vu": "2026-12-08"
+   "vu": "2026-12-10"
   },
   {
    "site": "cuisineaz",
@@ -339,7 +399,7 @@
    "total": 45,
    "pour": 6,
    "publie": "2022-06-24",
-   "vu": "2026-12-08"
+   "vu": "2026-12-10"
   },
   {
    "site": "cuisineaz",
@@ -939,66 +999,6 @@
    "total": 40,
    "pour": 6,
    "publie": "2026-11-19",
-   "vu": "2026-11-23"
-  },
-  {
-   "site": "cuisineaz",
-   "titre": "Infusion épicée de Noël",
-   "url": "https://www.cuisineaz.com/recettes/infusion-epicee-de-noel-121567.aspx",
-   "prep": 2,
-   "total": 7,
-   "pour": 1,
-   "publie": "2025-12-23",
-   "vu": "2026-11-23"
-  },
-  {
-   "site": "cuisineaz",
-   "titre": "Gyozas ou Raviolis japonais",
-   "url": "https://www.cuisineaz.com/recettes/gyozas-ou-raviolis-japonais-81783.aspx",
-   "prep": 30,
-   "total": 45,
-   "pour": 6,
-   "publie": "2022-07-08",
-   "vu": "2026-11-23"
-  },
-  {
-   "site": "cuisineaz",
-   "titre": "Moules au miso",
-   "url": "https://www.cuisineaz.com/recettes/moules-au-miso-la-recette-au-micro-onde-126418.aspx",
-   "prep": 15,
-   "total": 24,
-   "pour": 2,
-   "publie": "2026-11-18",
-   "vu": "2026-11-23"
-  },
-  {
-   "site": "cuisineaz",
-   "titre": "Noix de Saint-Jacques poêlées en cuillères pour Noël",
-   "url": "https://www.cuisineaz.com/recettes/noix-de-saint-jacques-poelees-en-cuilleres-pour-noel-126378.aspx",
-   "prep": 20,
-   "total": 30,
-   "pour": 4,
-   "publie": "2026-11-18",
-   "vu": "2026-11-23"
-  },
-  {
-   "site": "cuisineaz",
-   "titre": "Risotto de chou-fleur à la milanaise et aux lardons",
-   "url": "https://www.cuisineaz.com/recettes/risotto-de-chou-fleur-a-la-milanaise-et-aux-lardons-la-recette-facile-126414.aspx",
-   "prep": 20,
-   "total": 50,
-   "pour": 4,
-   "publie": "2026-11-18",
-   "vu": "2026-11-23"
-  },
-  {
-   "site": "cuisineaz",
-   "titre": "Œuf au plat vapeur au thon",
-   "url": "https://www.cuisineaz.com/recettes/oeuf-au-plat-vapeur-au-thon-la-recette-rapide-au-jaune-coulant-126172.aspx",
-   "prep": 5,
-   "total": 8,
-   "pour": 1,
-   "publie": "2026-11-08",
    "vu": "2026-11-23"
   }
  ]
