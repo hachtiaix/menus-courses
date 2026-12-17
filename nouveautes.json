@@ -153,13 +153,53 @@
   },
   {
    "site": "cuisineaz",
+   "titre": "Galette complète au sarrasin",
+   "url": "https://www.cuisineaz.com/recettes/galette-complete-au-sarrasin-jambon-oeuf-et-fromage-127133.aspx",
+   "prep": 15,
+   "total": 50,
+   "pour": 4,
+   "publie": "2026-12-17",
+   "vu": "2026-12-17"
+  },
+  {
+   "site": "cuisineaz",
+   "titre": "Œufs farcis au saumon fumé et crevettes, l'entrée fraîche de Noël",
+   "url": "https://www.cuisineaz.com/recettes/ufs-farcis-au-saumon-fume-et-crevettes-l-entree-fraiche-de-noel-127131.aspx",
+   "prep": 20,
+   "total": 30,
+   "pour": 4,
+   "publie": "2026-12-16",
+   "vu": "2026-12-17"
+  },
+  {
+   "site": "cuisineaz",
+   "titre": "Tarticlette",
+   "url": "https://www.cuisineaz.com/recettes/tarticlette-la-tarte-salee-inspiree-de-la-raclette-pour-les-soirs-d-hiver-127125.aspx",
+   "prep": 10,
+   "total": 55,
+   "pour": 4,
+   "publie": "2026-12-16",
+   "vu": "2026-12-17"
+  },
+  {
+   "site": "cuisineaz",
+   "titre": "Poulet aux morilles à la crème et au vin blanc",
+   "url": "https://www.cuisineaz.com/recettes/poulet-aux-morilles-a-la-creme-et-au-vin-blanc-le-plat-de-fete-mijote-127138.aspx",
+   "prep": 30,
+   "total": 100,
+   "pour": 4,
+   "publie": "2026-12-15",
+   "vu": "2026-12-17"
+  },
+  {
+   "site": "cuisineaz",
    "titre": "Ragoût de veau aux légumes et pommes de terre dorées",
    "url": "https://www.cuisineaz.com/recettes/ragout-de-veau-aux-legumes-et-pommes-de-terre-dorees-le-plat-mijote-familial-127132.aspx",
    "prep": 30,
    "total": 135,
    "pour": 4,
    "publie": "2026-12-15",
-   "vu": "2026-12-15"
+   "vu": "2026-12-17"
   },
   {
    "site": "cuisineaz",
@@ -169,7 +209,7 @@
    "total": 95,
    "pour": 4,
    "publie": "2026-12-14",
-   "vu": "2026-12-15"
+   "vu": "2026-12-17"
   },
   {
    "site": "cuisineaz",
@@ -179,7 +219,7 @@
    "total": 70,
    "pour": 4,
    "publie": "2026-12-14",
-   "vu": "2026-12-15"
+   "vu": "2026-12-17"
   },
   {
    "site": "cuisineaz",
@@ -189,7 +229,7 @@
    "total": 50,
    "pour": 4,
    "publie": "2026-12-14",
-   "vu": "2026-12-15"
+   "vu": "2026-12-17"
   },
   {
    "site": "cuisineaz",
@@ -199,7 +239,7 @@
    "total": 50,
    "pour": 4,
    "publie": "2026-12-14",
-   "vu": "2026-12-15"
+   "vu": "2026-12-17"
   },
   {
    "site": "cuisineaz",
@@ -209,7 +249,7 @@
    "total": 42,
    "pour": 4,
    "publie": "2026-12-13",
-   "vu": "2026-12-15"
+   "vu": "2026-12-17"
   },
   {
    "site": "cuisineaz",
@@ -219,7 +259,7 @@
    "total": 30,
    "pour": 4,
    "publie": "2026-12-13",
-   "vu": "2026-12-15"
+   "vu": "2026-12-17"
   },
   {
    "site": "cuisineaz",
@@ -229,7 +269,7 @@
    "total": 35,
    "pour": 4,
    "publie": "2026-12-13",
-   "vu": "2026-12-15"
+   "vu": "2026-12-17"
   },
   {
    "site": "cuisineaz",
@@ -239,7 +279,7 @@
    "total": 57,
    "pour": 4,
    "publie": "2026-12-13",
-   "vu": "2026-12-15"
+   "vu": "2026-12-17"
   },
   {
    "site": "cuisineaz",
@@ -249,7 +289,7 @@
    "total": 85,
    "pour": 4,
    "publie": "2026-12-12",
-   "vu": "2026-12-15"
+   "vu": "2026-12-17"
   },
   {
    "site": "cuisineaz",
@@ -259,7 +299,7 @@
    "total": 33,
    "pour": 4,
    "publie": "2026-12-12",
-   "vu": "2026-12-15"
+   "vu": "2026-12-17"
   },
   {
    "site": "cuisineaz",
@@ -269,7 +309,7 @@
    "total": 35,
    "pour": 4,
    "publie": "2026-12-12",
-   "vu": "2026-12-15"
+   "vu": "2026-12-17"
   },
   {
    "site": "cuisineaz",
@@ -279,7 +319,7 @@
    "total": 55,
    "pour": 8,
    "publie": "2023-04-18",
-   "vu": "2026-12-15"
+   "vu": "2026-12-17"
   },
   {
    "site": "cuisineaz",
@@ -289,7 +329,7 @@
    "total": 45,
    "pour": 4,
    "publie": "2026-12-11",
-   "vu": "2026-12-15"
+   "vu": "2026-12-17"
   },
   {
    "site": "cuisineaz",
@@ -299,7 +339,7 @@
    "total": 28,
    "pour": 4,
    "publie": "2026-12-11",
-   "vu": "2026-12-15"
+   "vu": "2026-12-17"
   },
   {
    "site": "cuisineaz",
@@ -309,7 +349,7 @@
    "total": 27,
    "pour": 4,
    "publie": "2026-12-11",
-   "vu": "2026-12-15"
+   "vu": "2026-12-17"
   },
   {
    "site": "cuisineaz",
@@ -319,7 +359,7 @@
    "total": 40,
    "pour": 6,
    "publie": "2022-08-19",
-   "vu": "2026-12-15"
+   "vu": "2026-12-17"
   },
   {
    "site": "cuisineaz",
@@ -329,7 +369,7 @@
    "total": 55,
    "pour": 4,
    "publie": "2026-12-10",
-   "vu": "2026-12-15"
+   "vu": "2026-12-17"
   },
   {
    "site": "cuisineaz",
@@ -339,7 +379,7 @@
    "total": 15,
    "pour": 2,
    "publie": "2026-12-10",
-   "vu": "2026-12-15"
+   "vu": "2026-12-17"
   },
   {
    "site": "cuisineaz",
@@ -349,7 +389,7 @@
    "total": 30,
    "pour": 4,
    "publie": "2022-10-20",
-   "vu": "2026-12-15"
+   "vu": "2026-12-17"
   },
   {
    "site": "cuisineaz",
@@ -359,7 +399,7 @@
    "total": 20,
    "pour": 4,
    "publie": "2022-06-17",
-   "vu": "2026-12-15"
+   "vu": "2026-12-17"
   },
   {
    "site": "cuisineaz",
@@ -960,46 +1000,6 @@
    "pour": 4,
    "publie": "2025-11-20",
    "vu": "2026-11-30"
-  },
-  {
-   "site": "cuisineaz",
-   "titre": "Club sandwich aux poires grillées et au Gorgonzola AOP",
-   "url": "https://www.cuisineaz.com/recettes/club-sandwich-aux-poires-grillees-et-au-gorgonzola-116755.aspx",
-   "prep": 10,
-   "total": 15,
-   "pour": 4,
-   "publie": "2023-10-24",
-   "vu": "2026-11-30"
-  },
-  {
-   "site": "cuisineaz",
-   "titre": "Saumon fumé, aneth et gelée de citron vert",
-   "url": "https://www.cuisineaz.com/recettes/saumon-fume-aneth-et-gelee-de-citron-vert-115804.aspx",
-   "prep": 30,
-   "total": 35,
-   "pour": 4,
-   "publie": "2022-11-29",
-   "vu": "2026-11-30"
-  },
-  {
-   "site": "cuisineaz",
-   "titre": "Œufs cocotte aux champignons et au curcuma",
-   "url": "https://www.cuisineaz.com/recettes/oeufs-cocotte-aux-champignons-et-au-curcuma-la-recette-cremeuse-au-four-126548.aspx",
-   "prep": 25,
-   "total": 39,
-   "pour": 4,
-   "publie": "2026-11-23",
-   "vu": "2026-11-29"
-  },
-  {
-   "site": "cuisineaz",
-   "titre": "Parmentier de butternut facile",
-   "url": "https://www.cuisineaz.com/recettes/parmentier-de-butternut-facile-126341.aspx",
-   "prep": 15,
-   "total": 35,
-   "pour": 6,
-   "publie": "2026-11-23",
-   "vu": "2026-11-29"
   }
  ]
 }
