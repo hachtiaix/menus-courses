@@ -137,3 +137,9 @@ test("cc et cs restent invariables", () => {
   assert.equal(Qty.cook("2 cc de margarine", 1), "2 cc de margarine");
   assert.equal(Qty.cook("4 cs d'huile", 1), "4 cs d'huile");
 });
+
+test("125 g reste 125 g (recette et courses)", () => {
+  assert.equal(Qty.cook("125 g de beurre", 1), "125 g de beurre");
+  assert.equal(Qty.buy("125 g de beurre", 1, 4), "125 g de beurre");
+  assert.equal(Qty.cook("250 g de farine", 0.5), "125 g de farine");
+});

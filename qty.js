@@ -90,7 +90,7 @@ const pluralFirst=(name,n)=>{if(/^(ca[cs]|c[cs])\b/i.test(name))return name; // 
 
 function format(p){
   if(p.n==null)return p.name;
-  if(p.kind==="mass"){const g=p.n<100?Math.ceil(p.n):Math.ceil(p.n/10)*10;
+  if(p.kind==="mass"){const g=p.n<100?Math.ceil(p.n):Math.ceil(p.n/5-1e-9)*5; // au-delà de 100 g : par 5 g (125 g reste 125 g)
     return (g>=1000?fr(g/1000)+" kg":g+" g")+de(p.name)}
   if(p.kind==="vol"){const ml=Math.ceil(p.n);
     return (ml>=1000?fr(ml/1000)+" l":ml%10===0?ml/10+" cl":ml+" ml")+de(p.name)}
@@ -141,7 +141,7 @@ function step(text,dir){
   return n>=s||dir>0?format({...p,n:Math.max(n,s)}):null;
 }
 // Cuisine : la recette pour f fois plus de monde, sans arrondir à ce qui s'achète ; le reste du texte est gardé.
-function nice(x,dec){if(x>=100)return String(Math.round(x/10)*10);if(x>=20)return String(Math.round(x/5)*5);if(x>=10)return String(Math.round(x));
+function nice(x,dec){if(x>=100)return String(Math.round(x/5)*5); // par 5 : « 125 g » ne devient pas « 130 g »if(x>=20)return String(Math.round(x/5)*5);if(x>=10)return String(Math.round(x));
   if(dec)return fr(Math.round(x*10)/10);
   const q=Math.max(1,Math.round(x*4)),w=Math.floor(q/4),r=["","¼","½","¾"][q%4];return w?(r?w+" "+r:String(w)):r}
 // « cuillère(s) à café », « c. à c. », « càc » → « cac » ; à soupe → « cas » (invariables)
