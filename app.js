@@ -455,7 +455,7 @@ function minServ(r){const B=(r&&r.serves)||BASE,c=((r&&r.ingredients)||[]).map(i
 // Ajoute d'un coup les ingrédients de la recette d'un repas (magasin habituel, cumul) et s'en souvient.
 function addMealIngredients(key){
   const m=S.meals[key],r=m&&recipeOf(m.text);if(!r)return;
-  const B=r.serves||BASE,n=Math.max(m.servings||DEFN,minServ(r)),ids=new Set(),items=[];
+  const B=r.serves||BASE,n=Data.recipeDessert(r)?B:Math.max(m.servings||DEFN,minServ(r)),ids=new Set(),items=[]; // dessert : le gâteau entier
   for(const g of r.ingredients){const store=defaultStore(g.t,g.store),t=Qty.buy(g.t,n/B,B);(pantryOf(g.t)?addCheck(store,t,key.slice(0,10),key):addToList(store,t)).forEach(x=>ids.add(x));items.push({t:g.t,store})}
   touch("meals",{...S.meals[key],added:{n,items,ids:[...ids],b:B}});
 }
@@ -610,7 +610,7 @@ const wkOff=()=>{if(Date.now()-(+LS.wkAt||0)>6*3600e3)LS.wk=0;return +LS.wk||0};
 const setWk=v=>{LS.wk=v;LS.wkAt=Date.now()};
 function monday(){const d=new Date();d.setHours(12);d.setDate(d.getDate()-((d.getDay()+6)%7)+7*wkOff());return d}
 const LEGACY_TS=1791714864000; // mise en ligne du suivi des ajouts (v29)
-const BASE=4,DEFN=3,VERSION="v295"; // BASE : recette sans nombre de parts ; DEFN : personnes par défaut d'un repas
+const BASE=4,DEFN=3,VERSION="v296"; // BASE : recette sans nombre de parts ; DEFN : personnes par défaut d'un repas
 function fmt(x){return String(Math.round(x*100)/100).replace(".",",")}
 function scaleText(t,f){
   const m=t.match(/^\s*(\d+\s+\d+\/\d+|\d+\/\d+|\d+(?:[.,]\d+)?)\s*(.*)$/);
@@ -850,7 +850,7 @@ function ingredientsDialog(name,mealKey,startN,after,step){
   const opts=sel=>lists.map(l=>`<option value="${l.id}" ${l.id===sel?"selected":""}>${esc(l.name)}</option>`).join("");
   const B=(r&&r.serves)||BASE; // la recette est écrite pour B personnes
   const meal=mealKey&&S.meals[mealKey],prev=meal&&meal.text===name&&meal.added;
-  let n=startN||(meal&&meal.servings)||DEFN;
+  let n=startN||(!r.virtual&&Data.recipeDessert(r)?B:0)||(meal&&meal.servings)||DEFN; // dessert : pour son nombre de parts
   const mn=r.virtual?1:minServ(r),eff=k=>Math.max(k,mn); // courses au moins pour le minimum de la recette
   const was=t=>prev&&prev.items.find(g=>g.t===t);
   const ov=document.createElement("div");ov.className="ov";
@@ -1485,7 +1485,7 @@ function md(text){const inl=x=>esc(x).replace(/\*\*(.+?)\*\*/g,"<b>$1</b>").repl
     end();out+=`<p>${inl(l)}</p>`}
   end();return `<div class="card steps md">${out}</div>`}
 // Vue cuisine : la recette pour un autre nombre de personnes, à l'écran seulement (la recette enregistrée ne change pas).
-function cookView(r,start){const B=r.serves||BASE;let n=start||B;
+function cookView(r,start){const B=r.serves||BASE;let n=Data.recipeDessert(r)?B:start||B; // gâteau : toujours pour son nombre de parts
   const got=cookGot[r.id]||(cookGot[r.id]=new Set()); // ingrédients déjà sortis / utilisés : barrés
   const ov=document.createElement("div");ov.className="ov cookov";
   const draw=()=>{$("#cn").textContent=n;$("#cb").textContent=n===B?"":`Recette écrite pour ${B} personne${B>1?"s":""}`;
