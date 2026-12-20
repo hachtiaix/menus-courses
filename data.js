@@ -47,7 +47,7 @@ function isPantry(S,name){
 }
 // Desserts (gâteaux, tartes sucrées…) : ce ne sont pas des repas, jamais proposés par 💡.
 // Deviné d'après le nom, modifiable dans la fiche de la recette (Type : Plat / Dessert).
-const DESSERT_WORDS=["gateau","cake","crumble","brownie","cookie","muffin","cupcake","clafoutis","fondant","moelleux","mousse au chocolat",
+const DESSERT_WORDS=["gateau","sable","cheesecake","cake","crumble","brownie","cookie","muffin","cupcake","clafoutis","fondant","moelleux","mousse au chocolat",
   "tiramisu","cheesecake","flan","madeleine","financier","charlotte","quatre quart","biscuit","gaufre","panna cotta","creme brulee","creme dessert",
   "riz au lait","compote","tarte aux pomme","tarte au citron","tarte tatin","tarte aux fraise","tarte au chocolat","far breton","kouign amann",
   "eclair","chou a la creme","profiterole","meringue","macaron","glace","sorbet","dessert","entremet","buche","galette des rois","beignet","banana bread"];
@@ -515,7 +515,8 @@ function fromSchema(x,url){
   const ingredients=splitSeasoning([].concat(x&&x.ingredients||[]).map(tidyIngredient).filter(Boolean)).slice(0,80);
   const st=[].concat(x&&x.steps||[]).slice(0,80),lines=[];let k=0;
   for(const p of st){const sec=unent(p&&p.s),t=unent(p&&p.t);if(sec&&sec!==lines.__sec){lines.push("# "+sec);lines.__sec=sec;k=0}if(t)lines.push(`${++k}. ${t}`)}
-  const prep=isoMinutes(x&&x.prep),a=adaptServes(serves,ingredients,lines.join("\n"));
+  // dessert (gâteau, tarte…) : gardé pour son nombre de parts, pas ramené à 3 ou 4
+  const prep=isoMinutes(x&&x.prep),a=guessDessert(name)?{serves,from:null,ingredients,steps:lines.join("\n")}:adaptServes(serves,ingredients,lines.join("\n"));
   return{name,serves:a.serves,from:a.from,ingredients:a.ingredients,steps:String(a.steps||"").slice(0,4000),source:SOURCE.test(url||"")?url:null,prep:prep||null};
 }
 // Période planifiée (du samedi au vendredi) : les 7 soirs et les midis du samedi et du dimanche

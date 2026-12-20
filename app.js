@@ -610,7 +610,7 @@ const wkOff=()=>{if(Date.now()-(+LS.wkAt||0)>6*3600e3)LS.wk=0;return +LS.wk||0};
 const setWk=v=>{LS.wk=v;LS.wkAt=Date.now()};
 function monday(){const d=new Date();d.setHours(12);d.setDate(d.getDate()-((d.getDay()+6)%7)+7*wkOff());return d}
 const LEGACY_TS=1791714864000; // mise en ligne du suivi des ajouts (v29)
-const BASE=4,DEFN=3,VERSION="v296"; // BASE : recette sans nombre de parts ; DEFN : personnes par défaut d'un repas
+const BASE=4,DEFN=3,VERSION="v297"; // BASE : recette sans nombre de parts ; DEFN : personnes par défaut d'un repas
 function fmt(x){return String(Math.round(x*100)/100).replace(".",",")}
 function scaleText(t,f){
   const m=t.match(/^\s*(\d+\s+\d+\/\d+|\d+\/\d+|\d+(?:[.,]\d+)?)\s*(.*)$/);
@@ -1594,7 +1594,10 @@ function recipeEditor(r,pre,after,onCancel){
     const x=Data.splitPaste(v);let lines=x.ingredients;
     if(!lines.length&&!x.steps)return;
     // prévue pour 1 ou 2 : adaptée pour 3 ou 4 (le nombre qui tombe le plus juste), étapes comprises
-    const a=x.pour?Data.adaptServes(x.pour,lines,x.steps):{serves:0,ingredients:lines,steps:x.steps,from:null};lines=a.ingredients;
+    // dessert (bouton 🍰 choisi, ou nom de gâteau) : gardé pour son nombre de parts ; un plat est ramené à 3 ou 4
+    const sweet=$("#sdes").value==="d"||Data.guessDessert(x.name||$("#rn").value||"");
+    if(sweet&&x.name&&!$("#rn").value.trim()){$("#sdes").value="d";if($("#rtags"))paintT()}
+    const a=x.pour&&!sweet?Data.adaptServes(x.pour,lines,x.steps):{serves:x.pour||0,ingredients:lines,steps:x.steps,from:null};lines=a.ingredients;
     if(x.pour)$("#sv").value=a.serves;
     if(x.name&&!$("#rn").value.trim())$("#rn").value=x.name;
     // déjà rempli : on remplace (sinon tout serait en double) ; « Annuler » ajoute à la suite
