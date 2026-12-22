@@ -610,7 +610,7 @@ const wkOff=()=>{if(Date.now()-(+LS.wkAt||0)>6*3600e3)LS.wk=0;return +LS.wk||0};
 const setWk=v=>{LS.wk=v;LS.wkAt=Date.now()};
 function monday(){const d=new Date();d.setHours(12);d.setDate(d.getDate()-((d.getDay()+6)%7)+7*wkOff());return d}
 const LEGACY_TS=1791714864000; // mise en ligne du suivi des ajouts (v29)
-const BASE=4,DEFN=3,VERSION="v298"; // BASE : recette sans nombre de parts ; DEFN : personnes par défaut d'un repas
+const BASE=4,DEFN=3,VERSION="v299"; // BASE : recette sans nombre de parts ; DEFN : personnes par défaut d'un repas
 const IOS=/iP(hone|ad|od)/.test(navigator.userAgent)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1); // iPadOS se présente comme un Mac
 function fmt(x){return String(Math.round(x*100)/100).replace(".",",")}
 function scaleText(t,f){
@@ -670,7 +670,7 @@ function secondHtml(k2,e,past,pos){ // pos : rang affiché (2ᵉ, 3ᵉ…), sans
 }
 function renderMenus(){
   const ps=Data.planSlots(todayKey()),sd=k=>new Date(k.slice(0,10)+"T12:00").toLocaleDateString("fr-FR",{weekday:"short",day:"numeric"}).replace(".","");
-  $("#title").innerHTML=`<span>Menus <span class="hicon">${MENU_ICON}</span></span><button class="hsugg" id="sugg"><i>💡</i><span><b>Suggérer</b><small>${sd(ps[0])} → ${sd(ps[ps.length-1])}</small></span></button>`;
+  $("#title").innerHTML=`<span>Menus <span class="hicon">${MENU_ICON}</span></span><button class="hsugg" id="sugg"><i>💡</i><span><b>Suggérer</b><small>pour ${sd(ps[0])} → ${sd(ps[ps.length-1])}</small></span></button>`;
   const m=monday(),today=todayKey();
   const end=new Date(m);end.setDate(m.getDate()+6);
   const f=d=>d.toLocaleDateString("fr-FR",{day:"numeric",month:"short"});
@@ -937,10 +937,10 @@ let stab="foyer"; // onglet des réglages ; « Synchro » à chaque ouverture
 const STABS=[["habitudes","Habitudes"],["rayons","Rayons"],["foyer","Synchro"]];
 // Liste des recettes (onglet Menus → Recettes) : recherche, A-Z, toucher = vue cuisine
 // filtres des recettes : Gourmand se cumule avec Été, Hiver ou Noël (les recettes de Noël sont aussi dans Hiver) ; « Toutes » enlève tout
-const rfOn=v=>v===""?!LS.rfg&&!LS.rfs:v==="g"?!!LS.rfg:LS.rfs===v;
+const rfOn=v=>v===""?!LS.rfg&&!LS.rfs&&!LS.rfn:v==="g"?!!LS.rfg:LS.rfs===v; // rfn : seulement les recettes sans étapes (à compléter)
 function recipesHtml(){const rs=live(S.recipes).sort((a,b)=>a.name.localeCompare(b.name));
-  return `${rs.length>3?`<input type="search" id="rq" class="rsearch" placeholder="🔍 Chercher une recette ou un ingrédient" autocomplete="off"><div class="rfil">${[["","Toutes"],["g","😋 Gourmand"],["ete","☀️ Été"],["hiver","❄️ Hiver"],["dec","🎄 Noël"]].map(([v,l])=>`<button type="button" data-rf="${v}" class="${rfOn(v)?"on":""}">${l}</button>`).join("")}</div>`:""}${rs.length?`<p class="mut count">${rs.length} recette${rs.length>1?"s":""}</p>`:""}${rs.length?(()=>{const g={};for(const r of rs){const L=(Data.plain(r.name).trim()[0]||"#").toUpperCase();(g[/[A-Z]/.test(L)?L:"#"]=g[/[A-Z]/.test(L)?L:"#"]||[]).push(r)}
-     return Object.keys(g).sort().map(L=>`<h3 class="ray letter" data-l="${L}">${L}</h3><div class="card" data-lc="${L}">${g[L].map(r=>`<div class="row link" data-r="${r.id}" data-f="${(r.gourmand?"g ":"")+({dec:"hiver dec"}[Data.recipeSeason(r)]||Data.recipeSeason(r))}" data-q="${esc(Data.plain(r.name+" "+r.ingredients.map(i=>i.t).join(" ")))}"><span class="t">${esc(r.name)}<br><small class="mut">${r.ingredients.length} ingrédient${r.ingredients.length>1?"s":""} · pour ${r.serves||BASE} pers.${Data.recipeDessert(r)?" · 🍰 dessert":""}${r.gourmand?" · 😋 gourmand":""}${{ete:" · ☀️ été",hiver:" · ❄️ hiver",dec:" · 🎄 Noël"}[Data.recipeSeason(r)]||""}</small></span><span class="mut">›</span></div>`).join("")}</div>`).join("")})():`<div class="card"><div class="empty">Aucune recette pour l'instant</div></div>`}`+azHtml(rs)+`<button class="fab" id="fabr" aria-label="Nouvelle recette" title="Nouvelle recette">+</button>`}
+  return `${rs.length>3?`<input type="search" id="rq" class="rsearch" placeholder="🔍 Chercher une recette ou un ingrédient" autocomplete="off"><div class="rfil">${[["","Toutes"],["g","😋 Gourmand"],["ete","☀️ Été"],["hiver","❄️ Hiver"],["dec","🎄 Noël"]].map(([v,l])=>`<button type="button" data-rf="${v}" class="${rfOn(v)?"on":""}">${l}</button>`).join("")}</div>`:""}${rs.length?(()=>{const ns=rs.filter(r=>!(r.steps||"").trim()).length;return `<p class="mut count"><span id="rcount">${rs.length} recette${rs.length>1?"s":""}</span>${ns?` · <button type="button" class="lnk${LS.rfn?" on":""}" id="rnost">${ns} sans étapes</button>`:""}</p>`})():""}${rs.length?(()=>{const g={};for(const r of rs){const L=(Data.plain(r.name).trim()[0]||"#").toUpperCase();(g[/[A-Z]/.test(L)?L:"#"]=g[/[A-Z]/.test(L)?L:"#"]||[]).push(r)}
+     return Object.keys(g).sort().map(L=>`<h3 class="ray letter" data-l="${L}">${L}</h3><div class="card" data-lc="${L}">${g[L].map(r=>`<div class="row link" data-r="${r.id}" data-f="${(r.gourmand?"g ":"")+({dec:"hiver dec"}[Data.recipeSeason(r)]||Data.recipeSeason(r))+((r.steps||"").trim()?"":" nost")}" data-q="${esc(Data.plain(r.name+" "+r.ingredients.map(i=>i.t).join(" ")))}"><span class="t">${esc(r.name)}<br><small class="mut">${r.ingredients.length} ingrédient${r.ingredients.length>1?"s":""} · pour ${r.serves||BASE} pers.${Data.recipeDessert(r)?" · 🍰 dessert":""}${r.gourmand?" · 😋 gourmand":""}${{ete:" · ☀️ été",hiver:" · ❄️ hiver",dec:" · 🎄 Noël"}[Data.recipeSeason(r)]||""}</small></span><span class="mut">›</span></div>`).join("")}</div>`).join("")})():`<div class="card"><div class="empty">Aucune recette pour l'instant</div></div>`}`+azHtml(rs)+`<button class="fab" id="fabr" aria-label="Nouvelle recette" title="Nouvelle recette">+</button>`}
 // Index A-Z sur le bord droit (comme les Contacts) : toucher une lettre, ou glisser le doigt dessus, saute à ses recettes
 const lettre=r=>{const L=(Data.plain(r.name).trim()[0]||"#").toUpperCase();return /[A-Z]/.test(L)?L:"#"};
 function azHtml(rs){const ls=[...new Set(rs.map(lettre))].sort();
@@ -964,16 +964,18 @@ function wireRecipes(){const on=(sel,ev,fn)=>{const el=$(sel);if(el)el[ev]=fn};
   document.querySelectorAll("[data-r]").forEach(el=>el.onclick=()=>cookView(S.recipes[el.dataset.r])); // toucher = voir la recette
   // recherche : nom ou ingrédient, sans accents ; les lettres sans résultat disparaissent
   // + filtre Gourmand / Été / Hiver (gardé d'une fois sur l'autre)
-  const apply=()=>{const q=Data.plain(($("#rq")||{value:""}).value).trim(),need=[LS.rfg?"g":"",LS.rfs||""].filter(Boolean),f=need.length;let n=0;
+  const apply=()=>{const q=Data.plain(($("#rq")||{value:""}).value).trim(),need=[LS.rfg?"g":"",LS.rfs||"",LS.rfn?"nost":""].filter(Boolean),f=need.length;let n=0;
     document.querySelectorAll("[data-q]").forEach(el=>{const t=el.dataset.f.split(" "),ok=(!q||el.dataset.q.includes(q))&&need.every(x=>t.includes(x));el.hidden=!ok;n+=ok});
     document.querySelectorAll("[data-lc]").forEach(c=>{const any=[...c.children].some(x=>!x.hidden);c.hidden=!any;document.querySelector(`[data-l="${c.dataset.lc}"]`).hidden=!any});
-    const ct=document.querySelector(".count");if(ct)ct.textContent=q||f?`${n} recette${n>1?"s":""}`:`${live(S.recipes).length} recettes`;
+    const ct=$("#rcount");if(ct)ct.textContent=q||f?`${n} recette${n>1?"s":""}`:`${live(S.recipes).length} recettes`;
     const az=$(".az");if(az)az.hidden=!!(q||f)};
   on("#rq","oninput",apply);
   document.querySelectorAll("[data-rf]").forEach(b=>b.onclick=()=>{const v=b.dataset.rf;
-    if(!v){delete LS.rfg;delete LS.rfs}else if(v==="g"){if(LS.rfg)delete LS.rfg;else LS.rfg="1"}else if(LS.rfs===v)delete LS.rfs;else LS.rfs=v;
-    document.querySelectorAll("[data-rf]").forEach(x=>x.classList.toggle("on",rfOn(x.dataset.rf)));apply()});
-  if(LS.rfg||LS.rfs)apply()}
+    if(!v){delete LS.rfg;delete LS.rfs;delete LS.rfn}else if(v==="g"){if(LS.rfg)delete LS.rfg;else LS.rfg="1"}else if(LS.rfs===v)delete LS.rfs;else LS.rfs=v;
+    paintF();apply()});
+  const paintF=()=>{document.querySelectorAll("[data-rf]").forEach(x=>x.classList.toggle("on",rfOn(x.dataset.rf)));const b=$("#rnost");if(b)b.classList.toggle("on",!!LS.rfn)};
+  on("#rnost","onclick",()=>{if(LS.rfn)delete LS.rfn;else LS.rfn="1";paintF();apply()}); // recettes à compléter (sans étapes)
+  if(LS.rfg||LS.rfs||LS.rfn)apply()}
 // Onglet 📖 : « Recettes | Ingrédients » (les ingrédients utilisent l'écran des réglages, avec ce sélecteur à la place)
 const rseg=v=>`<div class="seg"><button data-rv="rec" class="${v==="rec"?"on":""}">Recettes</button><button data-rv="ing" class="${v==="ing"?"on":""}">Ingrédients</button></div>`;
 function renderRecipes(){
@@ -1011,7 +1013,7 @@ function renderSettings(inRecipes){
    rayons:`<div class="card ordre"><div class="row"><span class="t">Magasin</span><select id="ordl">${live(S.lists).sort(listSort).map(l=>`<option value="${l.id}" ${l.id===LS.ordl?"selected":""}>${esc(l.name)}</option>`).join("")}</select></div>
    ${rayonOrder(LS.ordl&&S.lists[LS.ordl]?LS.ordl:"auchan").map((r,i,all)=>`<div class="row"><span class="t">${r.icon} ${esc(r.label)}</span><button class="pill" data-up="${i}" ${i?"":"disabled"} aria-label="Monter">↑</button><button class="pill" data-dn="${i}" ${i<all.length-1?"":"disabled"} aria-label="Descendre">↓</button></div>`).join("")}</div>`,
    foyer:`<div class="card"><div class="row"><span class="t">Version de l'app<br><small class="mut">${VERSION}</small></span><button class="btn sec" id="upd">Mettre à jour</button></div></div>
-   <div class="card"><div class="row"><span class="t">Code de cet appareil<br><small class="mut">${code?"•".repeat(Math.min(code.length,12)):"non défini"} · ${STATE[status]}</small></span><button class="btn sec" id="setcode">Saisir</button></div>
+   <div class="card"><div class="row"><span class="t">Code de cet appareil<br><small class="mut">${code?"•".repeat(Math.min(code.length,12)):"non défini"} · ${STATE[status]}${code?code.length>=20?" · 🔒 code solide":" · ⚠ code court : changez-le (Changer le code du foyer)":""}</small></span><button class="btn sec" id="setcode">Saisir</button></div>
    <div class="row"><span class="t">Scanner le QR code<br><small class="mut">Montré par l'autre téléphone (⚙︎ → Synchro → QR code)</small></span><button class="btn sec" id="scancode">📷 Scanner</button></div>
    ${code?`<div class="row"><span class="t">Montrer le QR code<br><small class="mut">À scanner avec l'autre téléphone</small></span><button class="btn sec" id="qrcode">QR code</button></div>
    <div class="row"><span class="t">Copier le code<br><small class="mut">Pour le coller sur un autre appareil</small></span><button class="btn sec" id="cpcode">Copier</button></div>`:""}

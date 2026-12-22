@@ -1,4 +1,4 @@
-:root{--bg:#f6f4ef;--fg:#222;--card:#fff;--accent:#2f7d4f;--mut:#888;--line:#e5e1d8}
+:root{--bg:#f6f4ef;--fg:#222;--card:#fff;--accent:#2f7d4f;--mut:#6b6b6b;--line:#e5e1d8} /* --mut : gris lisible (contraste 4,9:1 ; #888 n'avait que 3,2:1) */
 @media(prefers-color-scheme:dark){:root{--bg:#161815;--fg:#eee;--card:#222522;--mut:#999;--line:#333}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--fg);font:17px -apple-system,system-ui,sans-serif;padding-bottom:calc(70px + env(safe-area-inset-bottom))}
@@ -163,7 +163,7 @@ section.day:has(.slotw.past) .dh{opacity:.5}
 #cfg{font-size:34px;line-height:1;width:48px;height:48px;padding:0;display:inline-flex;align-items:center;justify-content:center;margin-right:-8px}
 #status{width:12px;height:12px}
 #title:has(.hsugg){display:flex;align-items:center;gap:10px;min-width:0}
-.hsugg{margin:0 auto;display:flex;flex-direction:row;align-items:center;justify-content:center;gap:8px;min-width:150px;height:50px;padding:0 14px 0 10px;border:0;border-radius:14px;background:var(--accent);color:#fff;font:inherit;font-size:17px;letter-spacing:0;box-shadow:0 2px 8px rgba(0,0,0,.18)}
+.hsugg{margin:0 auto;display:flex;flex-direction:row;align-items:center;justify-content:center;gap:6px;min-width:0;height:50px;padding:0 12px 0 8px;border:0;border-radius:14px;background:var(--accent);color:#fff;font:inherit;font-size:17px;letter-spacing:0;box-shadow:0 2px 8px rgba(0,0,0,.18)}
 .hsugg i{font-style:normal;font-size:30px;line-height:1}.hsugg span{display:flex;flex-direction:column;align-items:flex-start;gap:1px}.hsugg b{font-weight:700;white-space:nowrap}.hsugg small{font-size:12px;font-weight:500;opacity:.9;white-space:nowrap}
 .hsugg:active{transform:scale(.97)}
 .sugrow{padding:10px 0;border-bottom:1px solid var(--line)}.sugrow:last-child{border:0}
@@ -535,3 +535,6 @@ select.fk{font:inherit;font-size:13px;color:var(--fg);padding:1px 4px;border:1px
 #title:has(.hnew){display:flex;align-items:center;gap:10px;min-width:0}
 .hnew{margin:0 auto;border:0;background:none;padding:0;width:52px;height:52px;display:grid;place-items:center;font-size:40px;line-height:1}
 .hnew:active{transform:scale(.96)}
+.lnk{border:0;background:none;padding:0;font:inherit;color:var(--accent);text-decoration:underline;cursor:pointer}
+.lnk.on{background:var(--accent);color:#fff;border-radius:999px;padding:1px 8px;text-decoration:none;font-weight:600}
+#title:has(.hsugg)>span:first-child,#title:has(.hnew)>span:first-child{white-space:nowrap} /* « Menus 🍽️ » ne passe jamais à la ligne */
