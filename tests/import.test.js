@@ -151,3 +151,13 @@ test("préparation : plusieurs ingrédients pour la même consigne", () => {
   assert.deepEqual(Data.prepList("Émincer l'oignon et l'ail. Couper l'agneau en gros morceaux."),
     ["Oignon : émincer", "Ail : émincer", "Agneau : couper en gros morceaux"]);
 });
+
+test("préparation : pronoms (« et les couper », « coupez-le »), négations et mots contenant « et »", () => {
+  assert.deepEqual(Data.prepList("Éplucher les pommes de terre et les couper en rondelles."), ["Pommes de terre : éplucher et couper en rondelles"]);
+  assert.deepEqual(Data.prepList("Laver les poireaux puis les émincer finement."), ["Poireaux : émincer finement"]);
+  assert.deepEqual(Data.prepList("Pelez et retirez les graines du potimarron. Coupez-le en petits dés."), ["Potimarron : couper en petits dés"]);
+  assert.deepEqual(Data.prepList("Couper le veau en morceaux et les faire revenir."), ["Veau : couper en morceaux"]);
+  assert.deepEqual(Data.prepList("Laver les courgettes, ne pas les peler."), []);
+  assert.deepEqual(Data.prepList("Ne pas éplucher les pommes de terre."), []);
+  assert.deepEqual(Data.prepList("Émiettez le bouillon cube."), ["Bouillon cube : émietter"]);
+});

@@ -567,20 +567,36 @@ const PREP_C=new RegExp("(?:^|[\\s(,.;])"+VCHAIN+"((?:\\s+(?:tr[eè]s\\s+)?finem
 const PRODUCT=/^(steak|steack|viande|boeuf|bœuf|porc|veau)s? hach|^tomates? (pel|concass)|^(fromage|gruy[eè]re|emmental|parmesan|comt[ée]|mozzarella)s? r[âa]p|^lardons/i;
 const NOT_FOOD=/^(plan|huile|eau|feu|four|po[êe]le|casserole|sauteuse|cocotte|plat|moule|mode|cuve|couvercle|torchon|cuill[eè]re|bol|saladier|planche)\b/i;
 const inf=v=>{v=v.toLowerCase().replace(/ez$/,"er");return v.replace(/^e(?=(plucher|mincer|craser|pepiner|mietter))/,"é").replace(/^h[âa]cher$/,"hacher")};
-function prepList(steps){const found=[],seen=new Set(),txt=String(steps||"").replace(/\n/g," . ");
+// « … et les couper en rondelles », « puis l'émincer » : le pronom renvoie à l'ingrédient nommé juste avant (même phrase)
+const PREP_D=new RegExp("(?:^|[\\s,;])(?:(?:et|puis)\\s+)?(?:les|la|le|l['’])\\s*"+VCHAIN+"("+EN+")","giu");
+// « Coupez-le en petits dés », « émincez-les » : l'ingrédient de la phrase, sinon celui de la phrase d'avant
+const PREP_E=new RegExp("(?:^|[\\s(,.;])("+PP+"(?:ez|er))-(?:les|le|la)(?![\\p{L}])("+EN+")","giu");
+const ARTNOUN=new RegExp(ART+NOUN,"giu");
+function prepList(steps){const found=[],txt=String(steps||"").replace(/\n/g," . ");
+  const keyOf=n=>plain(n).replace(/s\b/g,"").trim();
   const add=(i,noun,how)=>{noun=noun.trim().replace(/\s+/g," ");how=how.trim().replace(/\s+/g," ");
-    if(!noun||NOT_FOOD.test(noun)||PRODUCT.test(noun+" "+how))return;
-    const k=plain(noun).replace(/s\b/g,"");if(seen.has(k))return;seen.add(k);
-    found.push([i,noun.charAt(0).toUpperCase()+noun.slice(1)+" : "+how])};
-  const chain=c=>c.split(/\s*(?:,|et|puis)\s*/).filter(Boolean).map(inf).join(" et ");
-  for(const m of txt.matchAll(PREP_C))add(m.index,m[3],chain(m[1])+" "+m[2].trim());
+    if(!noun||NOT_FOOD.test(noun)||PRODUCT.test(noun+" "+how))return null;
+    const k=keyOf(noun),ex=found.find(x=>x.k===k);if(ex)return ex;
+    const it={i,k,noun,how};found.push(it);return it};
+  const more=(it,how)=>{how=how.trim().replace(/\s+/g," ");if(!it||!how||it.how.includes(how))return;it.how=it.how?it.how+" et "+how:how};
+  const chain=c=>c.split(/\s*,\s*|\s+(?:et|puis)\s+/).filter(Boolean).map(inf).join(" et "); // « émiettez » contient « et » : seulement le mot entier
+  // « ne pas les peler », « sans les éplucher » : pas une découpe à faire
+  const neg=p=>/(?:^|\s)(?:ne\s+(?:pas|plus|jamais)|sans|inutile\s+de)\s*$/i.test(txt.slice(Math.max(0,p-24),p+1));
+  for(const m of txt.matchAll(PREP_C))if(!neg(m.index))add(m.index,m[3],chain(m[1])+" "+m[2].trim());
   // « Émincer l'oignon et l'ail », « Peler les carottes, les navets et l'oignon » : chaque ingrédient de la suite
   const MORE=new RegExp("^\\s*(?:,|et)\\s*"+ART+NOUN+"("+EN+")","iu");
-  for(const m of txt.matchAll(PREP_B)){const how=(chain(m[1])+" "+m[3].trim()).trim();add(m.index,m[2],how);
+  for(const m of txt.matchAll(PREP_B)){if(neg(m.index))continue;const how=(chain(m[1])+" "+m[3].trim()).trim();add(m.index,m[2],how);
     let rest=txt.slice(m.index+m[0].length),k;
     while((k=rest.match(MORE))&&!/^(faire|laisser|mettre|remettre|prendre|servir|cuire|revenir|dorer|r[ée]server|ajouter|verser)\b/i.test(k[1])){add(m.index+1,k[1],(chain(m[1])+" "+k[2].trim()).trim());rest=rest.slice(k[0].length)}}
   for(const m of txt.matchAll(PREP_A))add(m.index,m[1],m[2].replace(/\(s\)/,""));
-  return found.sort((x,y)=>x[0]-y[0]).map(x=>x[1])}
+  // pronoms : l'ingrédient déjà repéré dans la phrase, sinon le dernier nommé avant le pronom
+  const start=p=>{let s=-1;for(const c of ".!?;")s=Math.max(s,txt.lastIndexOf(c,p-1));return s+1};
+  const lastNoun=(a,b)=>{let n=null;for(const m of txt.slice(a,b).matchAll(ARTNOUN))if(!NOT_FOOD.test(m[1]))n=m[1];return n};
+  const target=(a,b)=>{const inS=found.filter(x=>x.i>=a&&x.i<b).sort((x,y)=>y.i-x.i)[0];if(inS)return inS;const n=lastNoun(a,b);return n?add(a,n,""):null};
+  for(const m of txt.matchAll(PREP_D)){const p=m.index,s=start(p);if(neg(p))continue;more(target(s,p),(chain(m[1])+" "+m[2].trim()).trim())}
+  for(const m of txt.matchAll(PREP_E)){const p=m.index,s=start(p);if(neg(p))continue;let t=target(s,p);if(!t&&s>0){const s0=start(s-1);t=target(s0,s)}
+    more(t,(inf(m[1])+" "+m[2].trim()).trim())}
+  return found.filter(x=>x.how).sort((x,y)=>x.i-y.i).map(x=>x.noun.charAt(0).toUpperCase()+x.noun.slice(1)+" : "+x.how)}
 function clean(k,id,r){
   if(!okId(id)||!r||typeof r!=="object")return null;
   const ts=Number.isFinite(r.ts)?r.ts:0,deleted=r.deleted===true;

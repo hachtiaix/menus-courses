@@ -94,6 +94,8 @@ Deno.serve(async (req) => {
     if (!x) return reply({ error: "Pas de recette lisible sur cette page." }, 422);
     return reply({ ...shape(x), url });
   } catch (e) {
-    return reply({ error: "Lecture impossible (" + (e?.message || "erreur") + ")." }, 502);
+    // seulement nos propres messages (page 404, redirection…) ; une erreur inattendue reste générique
+    const own = /^(page \d{3}|redirection vers un autre site|trop de redirections)$/.test(e?.message || "");
+    return reply({ error: "Lecture impossible (" + (own ? e.message : "site injoignable") + ")." }, 502);
   }
 });
