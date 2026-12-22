@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-20",
+ "maj": "2026-12-22",
  "recettes": [
   {
    "site": "marmiton",
@@ -9,7 +9,7 @@
    "total": 35,
    "pour": 4,
    "publie": "2026-06-30",
-   "vu": "2026-12-20"
+   "vu": "2026-12-22"
   },
   {
    "site": "marmiton",
@@ -19,7 +19,7 @@
    "total": 15,
    "pour": 4,
    "publie": "2026-06-30",
-   "vu": "2026-12-20"
+   "vu": "2026-12-22"
   },
   {
    "site": "marmiton",
@@ -29,7 +29,7 @@
    "total": 15,
    "pour": 6,
    "publie": "2006-10-23",
-   "vu": "2026-12-20"
+   "vu": "2026-12-22"
   },
   {
    "site": "marmiton",
@@ -39,7 +39,7 @@
    "total": 270,
    "pour": 4,
    "publie": "2026-05-26",
-   "vu": "2026-12-20"
+   "vu": "2026-12-22"
   },
   {
    "site": "marmiton",
@@ -49,7 +49,7 @@
    "total": 40,
    "pour": 4,
    "publie": "2026-05-27",
-   "vu": "2026-12-20"
+   "vu": "2026-12-22"
   },
   {
    "site": "marmiton",
@@ -59,7 +59,7 @@
    "total": 15,
    "pour": 4,
    "publie": "2026-05-27",
-   "vu": "2026-12-20"
+   "vu": "2026-12-22"
   },
   {
    "site": "marmiton",
@@ -69,7 +69,7 @@
    "total": 205,
    "pour": 4,
    "publie": "2026-05-19",
-   "vu": "2026-12-20"
+   "vu": "2026-12-22"
   },
   {
    "site": "marmiton",
@@ -79,7 +79,7 @@
    "total": 75,
    "pour": 4,
    "publie": "2026-01-16",
-   "vu": "2026-12-20"
+   "vu": "2026-12-22"
   },
   {
    "site": "marmiton",
@@ -89,7 +89,7 @@
    "total": 210,
    "pour": 0,
    "publie": "2025-12-02",
-   "vu": "2026-12-20"
+   "vu": "2026-12-22"
   },
   {
    "site": "marmiton",
@@ -99,7 +99,7 @@
    "total": 65,
    "pour": 4,
    "publie": "2025-12-02",
-   "vu": "2026-12-20"
+   "vu": "2026-12-22"
   },
   {
    "site": "marmiton",
@@ -109,7 +109,7 @@
    "total": 50,
    "pour": 4,
    "publie": "2025-12-02",
-   "vu": "2026-12-20"
+   "vu": "2026-12-22"
   },
   {
    "site": "marmiton",
@@ -119,7 +119,7 @@
    "total": 65,
    "pour": 4,
    "publie": "2025-12-02",
-   "vu": "2026-12-20"
+   "vu": "2026-12-22"
   },
   {
    "site": "marmiton",
@@ -129,7 +129,7 @@
    "total": 15,
    "pour": 4,
    "publie": "2025-12-02",
-   "vu": "2026-12-20"
+   "vu": "2026-12-22"
   },
   {
    "site": "marmiton",
@@ -139,7 +139,7 @@
    "total": 125,
    "pour": 4,
    "publie": "2025-12-02",
-   "vu": "2026-12-20"
+   "vu": "2026-12-22"
   },
   {
    "site": "marmiton",
@@ -149,7 +149,67 @@
    "total": 45,
    "pour": 4,
    "publie": "2025-12-02",
-   "vu": "2026-12-20"
+   "vu": "2026-12-22"
+  },
+  {
+   "site": "cuisineaz",
+   "titre": "Blanquette de la mer au saumon et aux crevettes",
+   "url": "https://www.cuisineaz.com/recettes/blanquette-de-la-mer-au-saumon-et-aux-crevettes-le-plat-de-noel-facile-127248.aspx",
+   "prep": 15,
+   "total": 40,
+   "pour": 4,
+   "publie": "2026-12-21",
+   "vu": "2026-12-22"
+  },
+  {
+   "site": "cuisineaz",
+   "titre": "Tortilla wrap hack aux pleurotes",
+   "url": "https://www.cuisineaz.com/recettes/tortilla-wrap-hack-aux-pleurotes-127289.aspx",
+   "prep": 5,
+   "total": 10,
+   "pour": 4,
+   "publie": "2026-12-21",
+   "vu": "2026-12-22"
+  },
+  {
+   "site": "cuisineaz",
+   "titre": "Œufs croustillants au chili crisp",
+   "url": "https://www.cuisineaz.com/recettes/oeufs-croustillants-au-chili-crisp-127288.aspx",
+   "prep": 5,
+   "total": 10,
+   "pour": 1,
+   "publie": "2026-12-21",
+   "vu": "2026-12-22"
+  },
+  {
+   "site": "cuisineaz",
+   "titre": "Tomato soup et grilled cheese",
+   "url": "https://www.cuisineaz.com/recettes/tomato-soup-et-grilled-cheese-127287.aspx",
+   "prep": 15,
+   "total": 40,
+   "pour": 4,
+   "publie": "2026-12-21",
+   "vu": "2026-12-22"
+  },
+  {
+   "site": "cuisineaz",
+   "titre": "Tian d'hiver au Mont d'Or",
+   "url": "https://www.cuisineaz.com/recettes/tian-d-hiver-au-mont-d-or-la-recette-reconfortante-pour-les-soirs-froids-127237.aspx",
+   "prep": 20,
+   "total": 80,
+   "pour": 4,
+   "publie": "2026-12-21",
+   "vu": "2026-12-22"
+  },
+  {
+   "site": "cuisineaz",
+   "titre": "Gambas à l’ail et au citron au air fryer",
+   "url": "https://www.cuisineaz.com/recettes/gambas-a-l-ail-et-au-citron-au-air-fryer-l-entree-de-noel-rapide-126832.aspx",
+   "prep": 15,
+   "total": 23,
+   "pour": 4,
+   "publie": "2026-12-20",
+   "vu": "2026-12-22"
   },
   {
    "site": "cuisineaz",
@@ -159,7 +219,7 @@
    "total": 65,
    "pour": 4,
    "publie": "2026-12-18",
-   "vu": "2026-12-18"
+   "vu": "2026-12-22"
   },
   {
    "site": "cuisineaz",
@@ -169,7 +229,7 @@
    "total": 50,
    "pour": 4,
    "publie": "2026-12-17",
-   "vu": "2026-12-18"
+   "vu": "2026-12-22"
   },
   {
    "site": "cuisineaz",
@@ -179,7 +239,7 @@
    "total": 30,
    "pour": 4,
    "publie": "2026-12-16",
-   "vu": "2026-12-18"
+   "vu": "2026-12-22"
   },
   {
    "site": "cuisineaz",
@@ -189,7 +249,7 @@
    "total": 55,
    "pour": 4,
    "publie": "2026-12-16",
-   "vu": "2026-12-18"
+   "vu": "2026-12-22"
   },
   {
    "site": "cuisineaz",
@@ -199,7 +259,7 @@
    "total": 100,
    "pour": 4,
    "publie": "2026-12-15",
-   "vu": "2026-12-18"
+   "vu": "2026-12-22"
   },
   {
    "site": "cuisineaz",
@@ -209,7 +269,7 @@
    "total": 135,
    "pour": 4,
    "publie": "2026-12-15",
-   "vu": "2026-12-18"
+   "vu": "2026-12-22"
   },
   {
    "site": "cuisineaz",
@@ -219,7 +279,7 @@
    "total": 95,
    "pour": 4,
    "publie": "2026-12-14",
-   "vu": "2026-12-18"
+   "vu": "2026-12-22"
   },
   {
    "site": "cuisineaz",
@@ -229,7 +289,7 @@
    "total": 70,
    "pour": 4,
    "publie": "2026-12-14",
-   "vu": "2026-12-18"
+   "vu": "2026-12-22"
   },
   {
    "site": "cuisineaz",
@@ -239,7 +299,7 @@
    "total": 50,
    "pour": 4,
    "publie": "2026-12-14",
-   "vu": "2026-12-18"
+   "vu": "2026-12-22"
   },
   {
    "site": "cuisineaz",
@@ -249,7 +309,7 @@
    "total": 50,
    "pour": 4,
    "publie": "2026-12-14",
-   "vu": "2026-12-18"
+   "vu": "2026-12-22"
   },
   {
    "site": "cuisineaz",
@@ -259,7 +319,7 @@
    "total": 42,
    "pour": 4,
    "publie": "2026-12-13",
-   "vu": "2026-12-18"
+   "vu": "2026-12-22"
   },
   {
    "site": "cuisineaz",
@@ -269,7 +329,7 @@
    "total": 30,
    "pour": 4,
    "publie": "2026-12-13",
-   "vu": "2026-12-18"
+   "vu": "2026-12-22"
   },
   {
    "site": "cuisineaz",
@@ -279,7 +339,7 @@
    "total": 35,
    "pour": 4,
    "publie": "2026-12-13",
-   "vu": "2026-12-18"
+   "vu": "2026-12-22"
   },
   {
    "site": "cuisineaz",
@@ -289,7 +349,7 @@
    "total": 57,
    "pour": 4,
    "publie": "2026-12-13",
-   "vu": "2026-12-18"
+   "vu": "2026-12-22"
   },
   {
    "site": "cuisineaz",
@@ -299,7 +359,7 @@
    "total": 85,
    "pour": 4,
    "publie": "2026-12-12",
-   "vu": "2026-12-18"
+   "vu": "2026-12-22"
   },
   {
    "site": "cuisineaz",
@@ -309,7 +369,7 @@
    "total": 33,
    "pour": 4,
    "publie": "2026-12-12",
-   "vu": "2026-12-18"
+   "vu": "2026-12-22"
   },
   {
    "site": "cuisineaz",
@@ -319,7 +379,7 @@
    "total": 35,
    "pour": 4,
    "publie": "2026-12-12",
-   "vu": "2026-12-18"
+   "vu": "2026-12-22"
   },
   {
    "site": "cuisineaz",
@@ -329,7 +389,7 @@
    "total": 55,
    "pour": 8,
    "publie": "2023-04-18",
-   "vu": "2026-12-18"
+   "vu": "2026-12-22"
   },
   {
    "site": "cuisineaz",
@@ -339,7 +399,7 @@
    "total": 45,
    "pour": 4,
    "publie": "2026-12-11",
-   "vu": "2026-12-18"
+   "vu": "2026-12-22"
   },
   {
    "site": "cuisineaz",
@@ -940,66 +1000,6 @@
    "pour": 4,
    "publie": "2026-11-25",
    "vu": "2026-12-02"
-  },
-  {
-   "site": "cuisineaz",
-   "titre": "Tacos au saumon, chou rouge et avocat",
-   "url": "https://www.cuisineaz.com/recettes/tacos-au-saumon-chou-rouge-et-avocat-la-recette-a-garnir-en-famille-126553.aspx",
-   "prep": 20,
-   "total": 30,
-   "pour": 4,
-   "publie": "2026-11-25",
-   "vu": "2026-12-01"
-  },
-  {
-   "site": "cuisineaz",
-   "titre": "Velouté de potimarron et patate douce facile",
-   "url": "https://www.cuisineaz.com/recettes/veloute-de-potimarron-et-patate-douce-facile-126343.aspx",
-   "prep": 20,
-   "total": 50,
-   "pour": 4,
-   "publie": "2026-11-25",
-   "vu": "2026-12-01"
-  },
-  {
-   "site": "cuisineaz",
-   "titre": "Purée de pommes de terre cuites au four",
-   "url": "https://www.cuisineaz.com/recettes/puree-de-pommes-de-terre-cuites-au-four-la-recette-onctueuse-au-gout-grille-126552.aspx",
-   "prep": 15,
-   "total": 105,
-   "pour": 4,
-   "publie": "2026-11-24",
-   "vu": "2026-12-01"
-  },
-  {
-   "site": "cuisineaz",
-   "titre": "Cuisse de dinde au Airfryer pour Noël",
-   "url": "https://www.cuisineaz.com/recettes/cuisse-de-dinde-au-airfryer-pour-noel-126602.aspx",
-   "prep": 25,
-   "total": 110,
-   "pour": 4,
-   "publie": "2026-11-24",
-   "vu": "2026-12-01"
-  },
-  {
-   "site": "cuisineaz",
-   "titre": "Mendiants aux raisins secs et amandes",
-   "url": "https://www.cuisineaz.com/recettes/mendiants-aux-raisins-secs-et-amandes-la-recette-facile-126569.aspx",
-   "prep": 20,
-   "total": 25,
-   "pour": 20,
-   "publie": "2026-11-24",
-   "vu": "2026-11-30"
-  },
-  {
-   "site": "cuisineaz",
-   "titre": "Croque-purée anti-gaspi au four",
-   "url": "https://www.cuisineaz.com/recettes/croque-puree-anti-gaspi-au-four-mozzarella-anchois-et-basilic-126537.aspx",
-   "prep": 20,
-   "total": 40,
-   "pour": 4,
-   "publie": "2026-11-24",
-   "vu": "2026-11-30"
   }
  ]
 }
