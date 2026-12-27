@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-26",
+ "maj": "2026-12-27",
  "recettes": [
   {
    "site": "marmiton",
@@ -9,7 +9,7 @@
    "total": 35,
    "pour": 4,
    "publie": "2026-06-30",
-   "vu": "2026-12-26"
+   "vu": "2026-12-27"
   },
   {
    "site": "marmiton",
@@ -19,7 +19,7 @@
    "total": 15,
    "pour": 4,
    "publie": "2026-06-30",
-   "vu": "2026-12-26"
+   "vu": "2026-12-27"
   },
   {
    "site": "marmiton",
@@ -29,7 +29,7 @@
    "total": 15,
    "pour": 6,
    "publie": "2006-10-23",
-   "vu": "2026-12-26"
+   "vu": "2026-12-27"
   },
   {
    "site": "marmiton",
@@ -39,7 +39,7 @@
    "total": 270,
    "pour": 4,
    "publie": "2026-05-26",
-   "vu": "2026-12-26"
+   "vu": "2026-12-27"
   },
   {
    "site": "marmiton",
@@ -49,7 +49,7 @@
    "total": 40,
    "pour": 4,
    "publie": "2026-05-27",
-   "vu": "2026-12-26"
+   "vu": "2026-12-27"
   },
   {
    "site": "marmiton",
@@ -59,7 +59,7 @@
    "total": 15,
    "pour": 4,
    "publie": "2026-05-27",
-   "vu": "2026-12-26"
+   "vu": "2026-12-27"
   },
   {
    "site": "marmiton",
@@ -69,7 +69,7 @@
    "total": 205,
    "pour": 4,
    "publie": "2026-05-19",
-   "vu": "2026-12-26"
+   "vu": "2026-12-27"
   },
   {
    "site": "marmiton",
@@ -79,7 +79,7 @@
    "total": 75,
    "pour": 4,
    "publie": "2026-01-16",
-   "vu": "2026-12-26"
+   "vu": "2026-12-27"
   },
   {
    "site": "marmiton",
@@ -89,7 +89,7 @@
    "total": 210,
    "pour": 0,
    "publie": "2025-12-02",
-   "vu": "2026-12-26"
+   "vu": "2026-12-27"
   },
   {
    "site": "marmiton",
@@ -99,7 +99,7 @@
    "total": 65,
    "pour": 4,
    "publie": "2025-12-02",
-   "vu": "2026-12-26"
+   "vu": "2026-12-27"
   },
   {
    "site": "marmiton",
@@ -109,7 +109,7 @@
    "total": 50,
    "pour": 4,
    "publie": "2025-12-02",
-   "vu": "2026-12-26"
+   "vu": "2026-12-27"
   },
   {
    "site": "marmiton",
@@ -119,7 +119,7 @@
    "total": 65,
    "pour": 4,
    "publie": "2025-12-02",
-   "vu": "2026-12-26"
+   "vu": "2026-12-27"
   },
   {
    "site": "marmiton",
@@ -129,7 +129,7 @@
    "total": 15,
    "pour": 4,
    "publie": "2025-12-02",
-   "vu": "2026-12-26"
+   "vu": "2026-12-27"
   },
   {
    "site": "marmiton",
@@ -139,7 +139,7 @@
    "total": 125,
    "pour": 4,
    "publie": "2025-12-02",
-   "vu": "2026-12-26"
+   "vu": "2026-12-27"
   },
   {
    "site": "marmiton",
@@ -149,7 +149,37 @@
    "total": 45,
    "pour": 4,
    "publie": "2025-12-02",
-   "vu": "2026-12-26"
+   "vu": "2026-12-27"
+  },
+  {
+   "site": "cuisineaz",
+   "titre": "Pommes de terre farcies aux restes de fromages pour un soir entre Noël et Nouvel",
+   "url": "https://www.cuisineaz.com/recettes/pommes-de-terre-farcies-aux-restes-de-fromages-pour-un-soir-entre-noel-et-nouvel-an-127301.aspx",
+   "prep": 25,
+   "total": 100,
+   "pour": 4,
+   "publie": "2026-12-27",
+   "vu": "2026-12-27"
+  },
+  {
+   "site": "cuisineaz",
+   "titre": "Soupe à l'oignon gratinée",
+   "url": "https://www.cuisineaz.com/recettes/soupe-a-l-oignon-gratinee-la-recette-facile-et-economique-127346.aspx",
+   "prep": 10,
+   "total": 50,
+   "pour": 6,
+   "publie": "2026-12-27",
+   "vu": "2026-12-27"
+  },
+  {
+   "site": "cuisineaz",
+   "titre": "Poêlée de gambas à l’ail et au piment vert",
+   "url": "https://www.cuisineaz.com/recettes/poelee-de-gambas-a-l-ail-et-au-piment-vert-la-recette-facile-facon-tapas-127236.aspx",
+   "prep": 15,
+   "total": 27,
+   "pour": 4,
+   "publie": "2026-12-27",
+   "vu": "2026-12-27"
   },
   {
    "site": "cuisineaz",
@@ -159,7 +189,7 @@
    "total": 85,
    "pour": 6,
    "publie": "2026-12-26",
-   "vu": "2026-12-26"
+   "vu": "2026-12-27"
   },
   {
    "site": "cuisineaz",
@@ -169,7 +199,7 @@
    "total": 50,
    "pour": 4,
    "publie": "2026-12-26",
-   "vu": "2026-12-26"
+   "vu": "2026-12-27"
   },
   {
    "site": "cuisineaz",
@@ -179,7 +209,7 @@
    "total": 25,
    "pour": 2,
    "publie": "2026-12-25",
-   "vu": "2026-12-26"
+   "vu": "2026-12-27"
   },
   {
    "site": "cuisineaz",
@@ -189,7 +219,7 @@
    "total": 55,
    "pour": 6,
    "publie": "2026-12-24",
-   "vu": "2026-12-26"
+   "vu": "2026-12-27"
   },
   {
    "site": "cuisineaz",
@@ -199,7 +229,7 @@
    "total": 23,
    "pour": 4,
    "publie": "2026-12-24",
-   "vu": "2026-12-26"
+   "vu": "2026-12-27"
   },
   {
    "site": "cuisineaz",
@@ -209,7 +239,7 @@
    "total": 45,
    "pour": 6,
    "publie": "2026-12-24",
-   "vu": "2026-12-26"
+   "vu": "2026-12-27"
   },
   {
    "site": "cuisineaz",
@@ -219,7 +249,7 @@
    "total": 235,
    "pour": 6,
    "publie": "2026-12-23",
-   "vu": "2026-12-26"
+   "vu": "2026-12-27"
   },
   {
    "site": "cuisineaz",
@@ -229,7 +259,7 @@
    "total": 25,
    "pour": 4,
    "publie": "2026-12-23",
-   "vu": "2026-12-26"
+   "vu": "2026-12-27"
   },
   {
    "site": "cuisineaz",
@@ -239,7 +269,7 @@
    "total": 190,
    "pour": 6,
    "publie": "2022-10-27",
-   "vu": "2026-12-26"
+   "vu": "2026-12-27"
   },
   {
    "site": "cuisineaz",
@@ -249,7 +279,7 @@
    "total": 45,
    "pour": 8,
    "publie": "2026-12-22",
-   "vu": "2026-12-26"
+   "vu": "2026-12-27"
   },
   {
    "site": "cuisineaz",
@@ -259,7 +289,7 @@
    "total": 85,
    "pour": 4,
    "publie": "2026-12-22",
-   "vu": "2026-12-26"
+   "vu": "2026-12-27"
   },
   {
    "site": "cuisineaz",
@@ -269,7 +299,7 @@
    "total": 40,
    "pour": 4,
    "publie": "2026-12-21",
-   "vu": "2026-12-26"
+   "vu": "2026-12-27"
   },
   {
    "site": "cuisineaz",
@@ -279,7 +309,7 @@
    "total": 10,
    "pour": 4,
    "publie": "2026-12-21",
-   "vu": "2026-12-26"
+   "vu": "2026-12-27"
   },
   {
    "site": "cuisineaz",
@@ -289,7 +319,7 @@
    "total": 10,
    "pour": 1,
    "publie": "2026-12-21",
-   "vu": "2026-12-26"
+   "vu": "2026-12-27"
   },
   {
    "site": "cuisineaz",
@@ -299,7 +329,7 @@
    "total": 40,
    "pour": 4,
    "publie": "2026-12-21",
-   "vu": "2026-12-26"
+   "vu": "2026-12-27"
   },
   {
    "site": "cuisineaz",
@@ -309,7 +339,7 @@
    "total": 80,
    "pour": 4,
    "publie": "2026-12-21",
-   "vu": "2026-12-26"
+   "vu": "2026-12-27"
   },
   {
    "site": "cuisineaz",
@@ -319,7 +349,7 @@
    "total": 23,
    "pour": 4,
    "publie": "2026-12-20",
-   "vu": "2026-12-26"
+   "vu": "2026-12-27"
   },
   {
    "site": "cuisineaz",
@@ -329,7 +359,7 @@
    "total": 65,
    "pour": 4,
    "publie": "2026-12-18",
-   "vu": "2026-12-26"
+   "vu": "2026-12-27"
   },
   {
    "site": "cuisineaz",
@@ -339,7 +369,7 @@
    "total": 50,
    "pour": 4,
    "publie": "2026-12-17",
-   "vu": "2026-12-26"
+   "vu": "2026-12-27"
   },
   {
    "site": "cuisineaz",
@@ -349,7 +379,7 @@
    "total": 30,
    "pour": 4,
    "publie": "2026-12-16",
-   "vu": "2026-12-26"
+   "vu": "2026-12-27"
   },
   {
    "site": "cuisineaz",
@@ -359,7 +389,7 @@
    "total": 55,
    "pour": 4,
    "publie": "2026-12-16",
-   "vu": "2026-12-26"
+   "vu": "2026-12-27"
   },
   {
    "site": "cuisineaz",
@@ -369,7 +399,7 @@
    "total": 100,
    "pour": 4,
    "publie": "2026-12-15",
-   "vu": "2026-12-26"
+   "vu": "2026-12-27"
   },
   {
    "site": "cuisineaz",
@@ -969,36 +999,6 @@
    "total": 25,
    "pour": 1,
    "publie": "2022-06-24",
-   "vu": "2026-12-06"
-  },
-  {
-   "site": "cuisineaz",
-   "titre": "Dinde de Noël légère, à préparer pour un repas festif et sain",
-   "url": "https://www.cuisineaz.com/recettes/dinde-de-noel-legere-a-preparer-pour-un-repas-festif-et-sain-126534.aspx",
-   "prep": 30,
-   "total": 270,
-   "pour": 8,
-   "publie": "2026-11-28",
-   "vu": "2026-12-06"
-  },
-  {
-   "site": "cuisineaz",
-   "titre": "Sapin de Noël en pâte feuilletée au fromage frais ail et fines herbes",
-   "url": "https://www.cuisineaz.com/recettes/sapin-de-noel-en-pate-feuilletee-au-fromage-frais-ail-et-fines-herbes-126357.aspx",
-   "prep": 20,
-   "total": 50,
-   "pour": 6,
-   "publie": "2026-11-28",
-   "vu": "2026-12-06"
-  },
-  {
-   "site": "cuisineaz",
-   "titre": "Tortilla espagnole de grand-mère",
-   "url": "https://www.cuisineaz.com/recettes/tortilla-espagnole-de-grand-mere-moelleuse-et-facile-au-quotidien-126543.aspx",
-   "prep": 20,
-   "total": 60,
-   "pour": 4,
-   "publie": "2026-11-28",
    "vu": "2026-12-06"
   }
  ]
