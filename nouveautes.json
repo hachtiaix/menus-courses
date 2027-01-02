@@ -1,5 +1,5 @@
 {
- "maj": "2027-01-01",
+ "maj": "2027-01-02",
  "recettes": [
   {
    "site": "marmiton",
@@ -9,7 +9,7 @@
    "total": 35,
    "pour": 4,
    "publie": "2026-06-30",
-   "vu": "2027-01-01"
+   "vu": "2027-01-02"
   },
   {
    "site": "marmiton",
@@ -19,7 +19,7 @@
    "total": 15,
    "pour": 4,
    "publie": "2026-06-30",
-   "vu": "2027-01-01"
+   "vu": "2027-01-02"
   },
   {
    "site": "marmiton",
@@ -29,7 +29,7 @@
    "total": 15,
    "pour": 6,
    "publie": "2006-10-23",
-   "vu": "2027-01-01"
+   "vu": "2027-01-02"
   },
   {
    "site": "marmiton",
@@ -39,7 +39,7 @@
    "total": 270,
    "pour": 4,
    "publie": "2026-05-26",
-   "vu": "2027-01-01"
+   "vu": "2027-01-02"
   },
   {
    "site": "marmiton",
@@ -49,7 +49,7 @@
    "total": 40,
    "pour": 4,
    "publie": "2026-05-27",
-   "vu": "2027-01-01"
+   "vu": "2027-01-02"
   },
   {
    "site": "marmiton",
@@ -59,7 +59,7 @@
    "total": 15,
    "pour": 4,
    "publie": "2026-05-27",
-   "vu": "2027-01-01"
+   "vu": "2027-01-02"
   },
   {
    "site": "marmiton",
@@ -69,7 +69,7 @@
    "total": 205,
    "pour": 4,
    "publie": "2026-05-19",
-   "vu": "2027-01-01"
+   "vu": "2027-01-02"
   },
   {
    "site": "marmiton",
@@ -79,7 +79,7 @@
    "total": 75,
    "pour": 4,
    "publie": "2026-01-16",
-   "vu": "2027-01-01"
+   "vu": "2027-01-02"
   },
   {
    "site": "marmiton",
@@ -89,7 +89,7 @@
    "total": 210,
    "pour": 0,
    "publie": "2025-12-02",
-   "vu": "2027-01-01"
+   "vu": "2027-01-02"
   },
   {
    "site": "marmiton",
@@ -99,7 +99,7 @@
    "total": 65,
    "pour": 4,
    "publie": "2025-12-02",
-   "vu": "2027-01-01"
+   "vu": "2027-01-02"
   },
   {
    "site": "marmiton",
@@ -109,7 +109,7 @@
    "total": 50,
    "pour": 4,
    "publie": "2025-12-02",
-   "vu": "2027-01-01"
+   "vu": "2027-01-02"
   },
   {
    "site": "marmiton",
@@ -119,7 +119,7 @@
    "total": 65,
    "pour": 4,
    "publie": "2025-12-02",
-   "vu": "2027-01-01"
+   "vu": "2027-01-02"
   },
   {
    "site": "marmiton",
@@ -129,7 +129,7 @@
    "total": 15,
    "pour": 4,
    "publie": "2025-12-02",
-   "vu": "2027-01-01"
+   "vu": "2027-01-02"
   },
   {
    "site": "marmiton",
@@ -139,7 +139,7 @@
    "total": 125,
    "pour": 4,
    "publie": "2025-12-02",
-   "vu": "2027-01-01"
+   "vu": "2027-01-02"
   },
   {
    "site": "marmiton",
@@ -149,7 +149,117 @@
    "total": 45,
    "pour": 4,
    "publie": "2025-12-02",
-   "vu": "2027-01-01"
+   "vu": "2027-01-02"
+  },
+  {
+   "site": "cuisineaz",
+   "titre": "Velouté de butternut et potimarron au gingembre",
+   "url": "https://www.cuisineaz.com/recettes/veloute-de-courge-butternut-et-potimarron-le-reconfort-de-saison-127337.aspx",
+   "prep": 15,
+   "total": 40,
+   "pour": 4,
+   "publie": "2027-01-01",
+   "vu": "2027-01-02"
+  },
+  {
+   "site": "cuisineaz",
+   "titre": "Croque-monsieur au foie gras et aux figues sèches",
+   "url": "https://www.cuisineaz.com/recettes/croque-monsieur-au-foie-gras-et-aux-figues-seches-la-recette-anti-gaspi-126934.aspx",
+   "prep": 15,
+   "total": 25,
+   "pour": 4,
+   "publie": "2027-01-01",
+   "vu": "2027-01-02"
+  },
+  {
+   "site": "cuisineaz",
+   "titre": "Gratin soufflé de purée au gruyère et au parmesan",
+   "url": "https://www.cuisineaz.com/recettes/gratin-souffle-de-puree-au-gruyere-et-au-parmesan-la-recette-anti-gaspi-127331.aspx",
+   "prep": 15,
+   "total": 55,
+   "pour": 4,
+   "publie": "2027-01-01",
+   "vu": "2027-01-02"
+  },
+  {
+   "site": "cuisineaz",
+   "titre": "Suprêmes de pintade farcis aux châtaignes",
+   "url": "https://www.cuisineaz.com/recettes/supremes-de-pintade-farcis-aux-chataignes-le-plat-du-premier-de-l-an-pour-2-personnes-127395.aspx",
+   "prep": 25,
+   "total": 60,
+   "pour": 2,
+   "publie": "2026-12-31",
+   "vu": "2027-01-02"
+  },
+  {
+   "site": "cuisineaz",
+   "titre": "Gnocchis au foie gras",
+   "url": "https://www.cuisineaz.com/recettes/gnocchis-au-foie-gras-l-idee-express-pour-finir-les-restes-du-reveillon-127386.aspx",
+   "prep": 5,
+   "total": 15,
+   "pour": 4,
+   "publie": "2026-12-31",
+   "vu": "2027-01-02"
+  },
+  {
+   "site": "cuisineaz",
+   "titre": "Pie aux restes de chapon et aux poireaux",
+   "url": "https://www.cuisineaz.com/recettes/pie-aux-restes-de-chapon-et-aux-poireaux-la-recette-anti-gaspi-feuilletee-126933.aspx",
+   "prep": 25,
+   "total": 80,
+   "pour": 4,
+   "publie": "2026-12-31",
+   "vu": "2027-01-02"
+  },
+  {
+   "site": "cuisineaz",
+   "titre": "Soupe de poireaux et lentilles corail",
+   "url": "https://www.cuisineaz.com/recettes/soupe-de-poireaux-et-lentilles-corail-le-diner-leger-et-pas-cher-apres-les-fetes-127385.aspx",
+   "prep": 10,
+   "total": 35,
+   "pour": 4,
+   "publie": "2026-12-31",
+   "vu": "2027-01-02"
+  },
+  {
+   "site": "cuisineaz",
+   "titre": "Dhal de lentilles corail à la patate douce",
+   "url": "https://www.cuisineaz.com/recettes/dhal-de-lentilles-corail-a-la-patate-douce-le-plat-vegetarien-pas-cher-pour-le-nouvel-an-127382.aspx",
+   "prep": 15,
+   "total": 40,
+   "pour": 4,
+   "publie": "2026-12-31",
+   "vu": "2027-01-02"
+  },
+  {
+   "site": "cuisineaz",
+   "titre": "Huîtres gratinées au champagne",
+   "url": "https://www.cuisineaz.com/recettes/huitres-gratinees-au-champagne-l-entree-chaude-et-gastronomique-des-fetes-126785.aspx",
+   "prep": 20,
+   "total": 32,
+   "pour": 4,
+   "publie": "2026-12-31",
+   "vu": "2027-01-02"
+  },
+  {
+   "site": "cuisineaz",
+   "titre": "Croque-monsieur au jambon et comté",
+   "url": "https://www.cuisineaz.com/recettes/croque-monsieur-au-jambon-et-comte-le-dejeuner-facile-et-pas-cher-127381.aspx",
+   "prep": 15,
+   "total": 30,
+   "pour": 4,
+   "publie": "2026-12-31",
+   "vu": "2027-01-02"
+  },
+  {
+   "site": "cuisineaz",
+   "titre": "Gratin dauphinois aux noisettes torréfiées",
+   "url": "https://www.cuisineaz.com/recettes/gratin-dauphinois-aux-noisettes-torrefiees-la-recette-cremeuse-et-croquante-127328.aspx",
+   "prep": 20,
+   "total": 95,
+   "pour": 4,
+   "publie": "2026-12-31",
+   "vu": "2027-01-02"
   },
   {
    "site": "cuisineaz",
@@ -159,7 +269,7 @@
    "total": 60,
    "pour": 4,
    "publie": "2026-12-30",
-   "vu": "2026-12-31"
+   "vu": "2027-01-02"
   },
   {
    "site": "cuisineaz",
@@ -169,7 +279,7 @@
    "total": 20,
    "pour": 4,
    "publie": "2026-12-30",
-   "vu": "2026-12-31"
+   "vu": "2027-01-02"
   },
   {
    "site": "cuisineaz",
@@ -179,7 +289,7 @@
    "total": 30,
    "pour": 4,
    "publie": "2026-12-30",
-   "vu": "2026-12-31"
+   "vu": "2027-01-02"
   },
   {
    "site": "cuisineaz",
@@ -189,7 +299,7 @@
    "total": 51,
    "pour": 4,
    "publie": "2026-12-30",
-   "vu": "2026-12-31"
+   "vu": "2027-01-02"
   },
   {
    "site": "cuisineaz",
@@ -199,7 +309,7 @@
    "total": 16,
    "pour": 4,
    "publie": "2026-12-30",
-   "vu": "2026-12-31"
+   "vu": "2027-01-02"
   },
   {
    "site": "cuisineaz",
@@ -209,7 +319,7 @@
    "total": 35,
    "pour": 4,
    "publie": "2026-12-30",
-   "vu": "2026-12-31"
+   "vu": "2027-01-02"
   },
   {
    "site": "cuisineaz",
@@ -219,7 +329,7 @@
    "total": 25,
    "pour": 4,
    "publie": "2026-12-30",
-   "vu": "2026-12-31"
+   "vu": "2027-01-02"
   },
   {
    "site": "cuisineaz",
@@ -229,7 +339,7 @@
    "total": 27,
    "pour": 5,
    "publie": "2026-12-29",
-   "vu": "2026-12-31"
+   "vu": "2027-01-02"
   },
   {
    "site": "cuisineaz",
@@ -239,7 +349,7 @@
    "total": 55,
    "pour": 4,
    "publie": "2026-12-29",
-   "vu": "2026-12-31"
+   "vu": "2027-01-02"
   },
   {
    "site": "cuisineaz",
@@ -249,7 +359,7 @@
    "total": 10,
    "pour": 4,
    "publie": "2026-12-29",
-   "vu": "2026-12-31"
+   "vu": "2027-01-02"
   },
   {
    "site": "cuisineaz",
@@ -259,7 +369,7 @@
    "total": 10,
    "pour": 4,
    "publie": "2026-12-29",
-   "vu": "2026-12-31"
+   "vu": "2027-01-02"
   },
   {
    "site": "cuisineaz",
@@ -269,7 +379,7 @@
    "total": 54,
    "pour": 4,
    "publie": "2026-12-29",
-   "vu": "2026-12-31"
+   "vu": "2027-01-02"
   },
   {
    "site": "cuisineaz",
@@ -279,7 +389,7 @@
    "total": 40,
    "pour": 4,
    "publie": "2026-12-28",
-   "vu": "2026-12-31"
+   "vu": "2027-01-02"
   },
   {
    "site": "cuisineaz",
@@ -289,7 +399,7 @@
    "total": 70,
    "pour": 6,
    "publie": "2026-12-28",
-   "vu": "2026-12-31"
+   "vu": "2027-01-02"
   },
   {
    "site": "cuisineaz",
@@ -890,116 +1000,6 @@
    "pour": 4,
    "publie": "2026-12-07",
    "vu": "2026-12-13"
-  },
-  {
-   "site": "cuisineaz",
-   "titre": "Riz seychellois à l’ail, curcuma et gingembre au four",
-   "url": "https://www.cuisineaz.com/recettes/riz-seychellois-a-l-ail-curcuma-et-gingembre-au-four-77890.aspx",
-   "prep": 10,
-   "total": 40,
-   "pour": 6,
-   "publie": "2022-11-16",
-   "vu": "2026-12-13"
-  },
-  {
-   "site": "cuisineaz",
-   "titre": "Cordon bleu de champignons au jambon cru et à la tomme",
-   "url": "https://www.cuisineaz.com/recettes/cordon-bleu-de-champignons-au-jambon-cru-et-a-la-tomme-la-recette-croustillante-a-la-poele-126181.aspx",
-   "prep": 20,
-   "total": 35,
-   "pour": 4,
-   "publie": "2026-12-06",
-   "vu": "2026-12-12"
-  },
-  {
-   "site": "cuisineaz",
-   "titre": "Œufs cocotte champignons-curcuma pour deux",
-   "url": "https://www.cuisineaz.com/recettes/oeufs-cocotte-champignons-curcuma-pour-deux-la-recette-rapide-au-bain-marie-126549.aspx",
-   "prep": 15,
-   "total": 29,
-   "pour": 2,
-   "publie": "2026-12-06",
-   "vu": "2026-12-12"
-  },
-  {
-   "site": "cuisineaz",
-   "titre": "Poulet et pommes de terre grenailles au Ninja Crispi",
-   "url": "https://www.cuisineaz.com/recettes/poulet-et-pommes-de-terre-grenailles-au-ninja-crispi-le-repas-complet-a-l-air-fryer-126096.aspx",
-   "prep": 20,
-   "total": 50,
-   "pour": 4,
-   "publie": "2026-12-06",
-   "vu": "2026-12-12"
-  },
-  {
-   "site": "cuisineaz",
-   "titre": "Velouté de chou-fleur Dubarry",
-   "url": "https://www.cuisineaz.com/recettes/veloute-de-chou-fleur-dubarry-la-recette-anti-gaspi-reconfortante-126721.aspx",
-   "prep": 15,
-   "total": 45,
-   "pour": 4,
-   "publie": "2026-12-06",
-   "vu": "2026-12-12"
-  },
-  {
-   "site": "cuisineaz",
-   "titre": "Club sandwich au poulet et au bacon",
-   "url": "https://www.cuisineaz.com/recettes/club-sandwich-au-poulet-et-au-bacon-la-recette-rapide-et-complete-126084.aspx",
-   "prep": 20,
-   "total": 30,
-   "pour": 2,
-   "publie": "2026-12-05",
-   "vu": "2026-12-11"
-  },
-  {
-   "site": "cuisineaz",
-   "titre": "Frites croustillantes maison",
-   "url": "https://www.cuisineaz.com/recettes/frites-croustillantes-maison-la-recette-facile-a-double-cuisson-126059.aspx",
-   "prep": 25,
-   "total": 37,
-   "pour": 4,
-   "publie": "2026-12-05",
-   "vu": "2026-12-11"
-  },
-  {
-   "site": "cuisineaz",
-   "titre": "Tartelette crémeuse citron-ananas Del Monte®",
-   "url": "https://www.cuisineaz.com/recettes/tartelette-cremeuse-citron-ananas-del-monte-116890.aspx",
-   "prep": 20,
-   "total": 20,
-   "pour": 6,
-   "publie": "2023-12-01",
-   "vu": "2026-12-11"
-  },
-  {
-   "site": "cuisineaz",
-   "titre": "Vol-au-vent de poulet, boulettes et fruits de mer",
-   "url": "https://www.cuisineaz.com/recettes/vol-au-vent-de-poulet-boulettes-et-fruits-de-mer-la-recette-belge-revisitee-126057.aspx",
-   "prep": 25,
-   "total": 60,
-   "pour": 4,
-   "publie": "2026-12-04",
-   "vu": "2026-12-11"
-  },
-  {
-   "site": "cuisineaz",
-   "titre": "Citronnade à la menthe fraîche",
-   "url": "https://www.cuisineaz.com/recettes/citronnade-a-la-menthe-fraiche-la-recette-maison-facile-126086.aspx",
-   "prep": 10,
-   "total": 10,
-   "pour": 4,
-   "publie": "2026-12-04",
-   "vu": "2026-12-10"
-  },
-  {
-   "site": "cuisineaz",
-   "titre": "Quiche lorraine au petit-suisse",
-   "url": "https://www.cuisineaz.com/recettes/quiche-lorraine-au-petit-suisse-la-recette-familiale-facile-et-cremeuse-126718.aspx",
-   "prep": 20,
-   "total": 60,
-   "pour": 6,
-   "publie": "2026-12-04",
-   "vu": "2026-12-10"
   }
  ]
 }
